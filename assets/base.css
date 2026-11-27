@@ -90,6 +90,7 @@ button { font: inherit; cursor: pointer; }
 .carousel-btn { min-width: 44px; min-height: 44px; }
 .carousel-status { margin: 0 0 0 .5rem; font-size: .85rem; }
 .meme-in { animation: meme-in .45s cubic-bezier(.2, 1.4, .4, 1); }
+.meme-new { position: absolute; top: 6px; left: 6px; z-index: 1; }
 @keyframes meme-in { from { opacity: 0; transform: scale(.85) rotate(-3deg); } }
 
 /* ---------- oracle ---------- */

@@ -112,6 +112,8 @@
   ];
 
   // Caption boxes are percentages of the image. style "plain" = black text on a light panel, default = classic white Impact.
+  // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
+  const FRESH_DAYS = 14;
   const MEMES = [
     { img: "drake", alt: "Drake rejecting one thing and approving another", boxes: [
       { x: 52, y: 4, w: 46, h: 42, s: "plain", t: "A human GM who cancels every third session" },
@@ -372,6 +374,8 @@
     "this-is-fine": [580, 282], "two-buttons": [529, 800], "waiting-skeleton": [298, 403],
   };
 
+  const isFresh = (m) => m.added !== undefined && daysBetween(m.added, S.generated) <= FRESH_DAYS;
+
   function memeFigure(m) {
     const fig = el("figure", "meme");
     const [w, h] = MEME_SIZE[m.img];
@@ -382,6 +386,7 @@
     img.width = w;
     img.height = h;
     fig.appendChild(img);
+    if (isFresh(m)) fig.appendChild(el("span", "new meme-new", "NEW!"));
     const boxes = m.boxes || [
       ...(m.top ? [{ x: 2, y: 2, w: 96, h: 26, t: m.top }] : []),
       ...(m.bottom ? [{ x: 2, y: 72, w: 96, h: 26, t: m.bottom, s: "bottom" }] : []),
@@ -400,7 +405,10 @@
 
   // One meme at a time: prev / pause / next buttons, swipe on touch, auto-advance unless motion is reduced.
   function renderMemeCarousel(node) {
-    const order = MEMES.map((m, i) => i).sort(() => Math.random() - 0.5);
+    // Fresh memes first, newest first; the rest shuffled.
+    const fresh = MEMES.map((m, i) => i).filter((i) => isFresh(MEMES[i])).sort((a, b) => MEMES[b].added.localeCompare(MEMES[a].added));
+    const rest = MEMES.map((m, i) => i).filter((i) => !isFresh(MEMES[i])).sort(() => Math.random() - 0.5);
+    const order = [...fresh, ...rest];
     let pos = 0;
     let paused = reducedMotion;
     let held = false; // hovered or focused: wait, but don't count as a user pause
