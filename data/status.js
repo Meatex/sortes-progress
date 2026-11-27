@@ -7,7 +7,7 @@ window.SORTES_STATUS = {
     "weight_total": 301,
     "tasks_done": 29,
     "tasks_total": 191,
-    "side_quests": 15,
+    "side_quests": 16,
     "started": "2026-10-13",
     "eta": "2028-01-23"
   },
