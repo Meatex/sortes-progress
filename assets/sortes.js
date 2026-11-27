@@ -165,6 +165,9 @@
     { img: "roll-safe", alt: "Roll safe, tapping head", top: "Can't lose to the dragon", bottom: "if you never leave the tavern" },
     { img: "surprised-pikachu", alt: "Surprised Pikachu", boxes: [
       { x: 3, y: 3, w: 94, h: 34, s: "plain left", t: "Rogue: steals from the party\nParty: finds out\nRogue's player:" } ] },
+    { img: "sleeping-shaq", added: "2026-11-27", alt: "Shaq asleep, then wide awake with glowing eyes", boxes: [
+      { x: 3, y: 4, w: 44, h: 46, s: "plain", t: "Working on task {current}" },
+      { x: 3, y: 57, w: 44, h: 40, s: "plain", t: "Building a meme website to track {pct}% progress" } ] },
   ];
 
   const PROPHECIES = [
@@ -371,7 +374,7 @@
     drake: [800, 800], "expanding-brain": [570, 800], gru: [700, 449], harold: [480, 601],
     "left-exit": [800, 763], "one-does-not-simply": [568, 335], panik: [581, 800], pigeon: [800, 718],
     "roll-safe": [702, 395], "scroll-of-truth": [800, 773], "surprised-pikachu": [800, 800],
-    "this-is-fine": [580, 282], "two-buttons": [529, 800], "waiting-skeleton": [298, 403],
+    "sleeping-shaq": [640, 631], "this-is-fine": [580, 282], "two-buttons": [529, 800], "waiting-skeleton": [298, 403],
   };
 
   const isFresh = (m) => m.added !== undefined && daysBetween(m.added, S.generated) <= FRESH_DAYS;
