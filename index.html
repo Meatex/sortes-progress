@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alea iacta est? · The Sortes Dungeon (under construction)</title>
+<meta name="description" content="Live progress tracker for Sortes, a tabletop RPG where a deterministic engine rolls the dice and an AI game master narrates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@500;800;900&family=Comic+Neue:wght@700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/mix.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the progress</a>
+
+<div class="construction" role="note"><span aria-hidden="true">👺⛏️</span> THIS DUNGEON IS UNDER CONSTRUCTION · GOBLIN WORKERS ON SITE · MIND THE PIT TRAPS <span aria-hidden="true">⛏️👺</span></div>
+
+<div class="scroll" aria-label="Scrolling news"><div class="scroll-track"><span id="quip-list"></span></div></div>
+
+<header class="hero">
+  <p class="kicker">Thou hast found the official unofficial Sortes progress oracle</p>
+  <div class="hero-grid">
+  <div class="hero-main">
+  <div class="title-row"><span class="torch" aria-hidden="true">🔥</span><h1>Alea iacta est?</h1><span class="torch" aria-hidden="true">🔥</span></div>
+  <p class="verdict"><span data-token="verdict"></span></p>
+  <p class="verdict-en" data-token="verdictEn"></p>
+
+  <div class="xp">
+    <div class="xp-head"><span>XP to Sortes 1.0</span><span data-fill>LVL {pct}</span></div>
+    <div id="overall-bar"></div>
+  </div>
+
+  <ul class="abilities" aria-label="Character sheet">
+    <li><abbr title="Quests done">DON</abbr><b data-token="done"></b><span>+1</span></li>
+    <li><abbr title="Quests left">LFT</abbr><b data-token="left"></b><span>−5</span></li>
+    <li><abbr title="Days of the campaign">DAY</abbr><b data-token="days"></b><span>+2</span></li>
+    <li><abbr title="Side quests">SID</abbr><b data-token="sideQuests"></b><span>+3</span></li>
+    <li><abbr title="Percent complete">PCT</abbr><b data-token="pct"></b><span>+0</span></li>
+    <li><abbr title="Foretold launch year">ETA</abbr><b data-token="etaYear"></b><span>±d20</span></li>
+  </ul>
+
+  <p class="counter-line">Thou art adventurer <span class="counter" id="hit-counter">#0000000</span> to visit this dungeon</p>
+  </div>
+
+  <aside class="hero-memes" aria-labelledby="memes-title">
+    <h2 id="memes-title">Bestiary of memes <span class="comic small">(swipe!!)</span></h2>
+    <div id="meme-carousel"></div>
+  </aside>
+  </div>
+</header>
+
+<main id="main">
+  <section class="slab pitch">
+    <h2>What lurks within Sortes</h2>
+    <p class="lead">A tabletop RPG in thy browser: <em>the engine decides</em>, <em>the AI narrates</em>.</p>
+    <p>A deterministic engine runs the rules, rolls every die and keeps every hit point. An AI game master describes what happened, voices the NPCs and plots the campaign. It can't fudge thy rolls: thy nat 20 is real, and so is thy nat 1. <span class="comic">(sry)</span></p>
+    <p>Quest alone with an AI GM and AI companions, or gather a party where any seat, GM included, can be human or AI, and turns can be taken hours apart. Rules are packs: tweak them, write thine own, or invent an entirely new kind of game.</p>
+  </section>
+
+  <section class="slab">
+    <h2>Class features</h2>
+    <div id="features"></div>
+  </section>
+
+  <div class="two">
+    <section class="slab quest">
+      <h2>Active quest <span class="new">NEW!</span></h2>
+      <div id="current"></div>
+    </section>
+    <section class="slab">
+      <h2>Party composition</h2>
+      <div id="who"></div>
+      <h3>Long rests skipped</h3>
+      <div id="activity"></div>
+    </section>
+  </div>
+
+  <section class="slab">
+    <h2>Level progression</h2>
+    <div id="milestones"></div>
+  </section>
+
+  <section class="slab">
+    <h2>Adventure log</h2>
+    <div id="recent"></div>
+  </section>
+
+  <section class="slab oracle">
+    <h2>Roll for prophecy</h2>
+    <p class="center"><i>Sortes</i> were the lots Romans cast to read the future. Our oracle rolls a d20 instead. Same accuracy.</p>
+    <div id="oracle"></div>
+  </section>
+
+  <div class="two">
+    <section class="slab guestbook">
+      <h2>The Guild Guestbook</h2>
+      <ol class="gb">
+        <li><b>xX_DarkElf_Xx</b>: kewl dungeon!!! when can i play</li>
+        <li><b>BardOfLove69</b>: rolled to seduce the XP bar. nat 1.</li>
+        <li><b>RulesLawyer_Greg</b>: by RAW the bar rounds down. it does. i checked.</li>
+        <li><b>mimic_chest</b>: come closer and sign :)</li>
+        <li><b>The_Borrow_Checker</b>: this entry does not live long enough</li>
+      </ol>
+    </section>
+    <section class="slab badges">
+      <h2>Enchanted badges</h2>
+      <div class="buttons88">
+        <span class="b88">Best viewed with<br><b>+1 GOGGLES</b></span>
+        <span class="b88">Powered by<br><b>MANA &amp; RUST</b></span>
+        <span class="b88">Valid HTML<br><b>(DC 15)</b></span>
+        <span class="b88">AI GM<br><b>INSIDE™</b></span>
+        <span class="b88">No floats<br><b>ONLY DICE</b></span>
+        <span class="b88">Webring of<br><b>ENGINES</b></span>
+      </div>
+      <p class="center small">« <a href="#">prev</a> | Fantasy Engines Webring | <a href="#">next</a> »</p>
+    </section>
+  </div>
+
+  <section class="slab small">
+    <h2>How the XP is counted</h2>
+    <p>Every task in the plan has a size: small counts 1, medium counts 3. Progress is the weight of finished tasks over the weight of all tasks, straight from the plan and the task ledger. The foretold launch assumes the party keeps its pace, which parties never do.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><i>sors, sortis</i> (f.): a lot cast to decide one's fate. Snapshot of <span data-token="generated"></span>.</p>
+</footer>
+
+<script src="data/status.js"></script>
+<script src="assets/sortes.js"></script>
+<script>
+  const s = Sortes.status.overall;
+  document.getElementById("hit-counter").textContent = "#" + String(1337 + s.tasks_done * 420 + s.side_quests * 69).padStart(7, "0");
+
+  // Magic sparks follow the mouse (not on touch, not with reduced motion).
+  if (matchMedia("(pointer: fine)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    let last = 0;
+    addEventListener("mousemove", (e) => {
+      if (e.timeStamp - last < 40) return;
+      last = e.timeStamp;
+      const p = document.createElement("span");
+      p.className = "spark";
+      p.setAttribute("aria-hidden", "true");
+      p.textContent = "✦";
+      p.style.left = e.pageX + "px";
+      p.style.top = e.pageY + "px";
+      document.body.appendChild(p);
+      setTimeout(() => p.remove(), 800);
+    });
+  }
+</script>
+</body>
+</html>

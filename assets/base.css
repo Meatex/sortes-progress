@@ -1,0 +1,123 @@
+/* Structure shared by every theme. Themes set the custom properties and the look. */
+:root {
+  --bar-bg: #222;
+  --bar-fill: #0f0;
+  --bar-h: 18px;
+  --who-human: #ffb000;
+  --who-both: #b06bff;
+  --who-agent: #00c8ff;
+  --hm-0: #2a2a2a;
+  --hm-1: #3d7a2e;
+  --hm-2: #5fbf3f;
+  --hm-3: #9dff6a;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; overflow-x: hidden; }
+img { max-width: 100%; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+.skip-link { position: absolute; left: -9999px; top: 0; z-index: 10000; padding: .5rem 1rem; background: #fff; color: #000; }
+.skip-link:focus { left: 1rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- progress bars ---------- */
+.bar { position: relative; height: var(--bar-h); background: var(--bar-bg); overflow: hidden; }
+.bar-fill { height: 100%; width: var(--pct); background: var(--bar-fill); animation: bar-grow 1.6s cubic-bezier(.2, .9, .2, 1.2) both; }
+.bar-big { --bar-h: 46px; }
+.bar-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: .3em; font-weight: 700; }
+@keyframes bar-grow { from { width: 0; } }
+
+/* ---------- milestones ---------- */
+.milestones { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.ms-head { display: flex; gap: .6rem; align-items: baseline; flex-wrap: wrap; margin-bottom: .3rem; }
+.ms-id { font-weight: 700; min-width: 3.2em; }
+.ms-name { flex: 1; min-width: 12ch; }
+.ms-flavour { display: block; font-size: .85em; opacity: .75; margin-top: .25rem; }
+
+/* ---------- features ---------- */
+.features { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.feature-name { margin: 0 0 .4rem; }
+.feature-blurb { margin: 0 0 .8rem; }
+.feature-pct { display: block; margin-top: .4rem; font-size: .85em; }
+
+/* ---------- recent / who / activity ---------- */
+.recent { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
+.recent-item { display: grid; grid-template-columns: 7.5em 5em 1fr; gap: .5rem; align-items: baseline; }
+@media (max-width: 520px) { .recent-item { grid-template-columns: 6.5em 1fr; } .recent-who { grid-column: 1 / -1; font-size: .85em; opacity: .8; } }
+.recent-id { font-weight: 700; }
+
+.who-stack { display: flex; height: 26px; overflow: hidden; }
+.who-seg.who-human { background: var(--who-human); }
+.who-seg.who-both { background: var(--who-both); }
+.who-seg.who-agent { background: var(--who-agent); }
+.who-legend { list-style: none; padding: 0; margin: .5rem 0; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+.who-legend li::before { content: ""; display: inline-block; width: .9em; height: .9em; margin-right: .4em; vertical-align: -.1em; }
+.who-legend .who-human::before { background: var(--who-human); }
+.who-legend .who-both::before { background: var(--who-both); }
+.who-legend .who-agent::before { background: var(--who-agent); }
+
+.heatmap { --hm: 14px; display: grid; grid-template-rows: repeat(7, var(--hm)); grid-auto-flow: column; grid-auto-columns: var(--hm); gap: 3px; overflow-x: auto; padding-bottom: 4px; }
+.hm { display: block; border-radius: 2px; }
+.hm-x { visibility: hidden; }
+.hm-0 { background: var(--hm-0); }
+.hm-1 { background: var(--hm-1); }
+.hm-2 { background: var(--hm-2); }
+.hm-3 { background: var(--hm-3); }
+
+/* ---------- memes ---------- */
+.meme { position: relative; margin: 0; container-type: inline-size; }
+.meme img { display: block; width: 100%; height: auto; }
+.cap {
+  position: absolute; display: flex; align-items: flex-start; justify-content: center; text-align: center;
+  font-family: Impact, Anton, "Arial Narrow Bold", sans-serif; text-transform: uppercase; color: #fff;
+  font-size: 7cqw; line-height: 1.05; white-space: pre-line; overflow-wrap: break-word;
+  text-shadow: 2px 2px 0 #000, -2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000, 0 2px 0 #000, 0 -2px 0 #000, 2px 0 0 #000, -2px 0 0 #000;
+}
+.cap-bottom { align-items: flex-end; }
+.cap-small { font-size: 4.6cqw; }
+.cap-plain { font-family: Arial, Helvetica, sans-serif; font-weight: 700; text-transform: none; color: #111; text-shadow: none; font-size: 5cqw; align-items: center; }
+.cap-plain.cap-small { font-size: 3.4cqw; }
+.cap-left { text-align: left; justify-content: flex-start; align-items: flex-start; }
+
+/* Carousel: a fixed-height stage so the page never jumps; each figure is as wide as its aspect ratio allows. */
+.carousel-stage { --meme-h: 420px; display: grid; place-items: center; height: var(--meme-h); touch-action: pan-y; user-select: none; }
+.carousel-stage .meme { width: min(100%, calc(var(--meme-h) * var(--ar))); }
+.carousel-stage .meme img { pointer-events: none; }
+.carousel-controls { display: flex; align-items: center; justify-content: center; gap: .5rem; margin-top: .8rem; }
+.carousel-btn { min-width: 44px; min-height: 44px; }
+.carousel-status { margin: 0 0 0 .5rem; font-size: .85rem; }
+.meme-in { animation: meme-in .45s cubic-bezier(.2, 1.4, .4, 1); }
+@keyframes meme-in { from { opacity: 0; transform: scale(.85) rotate(-3deg); } }
+
+/* ---------- oracle ---------- */
+.oracle-die {
+  width: 120px; height: 120px; margin: 0 auto 1rem; display: grid; place-items: center;
+  font-size: 2.6rem; font-weight: 900; color: #fff;
+  clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  background: linear-gradient(135deg, #6b2bff, #ff2bd6);
+}
+.oracle-rolling { animation: die-spin .25s linear infinite; }
+.oracle-nat20 { background: linear-gradient(135deg, #ffe600, #ff7a00); color: #000; }
+.oracle-nat1 { background: linear-gradient(135deg, #400, #c00); }
+.oracle-btn { display: block; margin: 0 auto; }
+.oracle-out { text-align: center; min-height: 3em; max-width: 60ch; margin: 1rem auto 0; }
+@keyframes die-spin { to { transform: rotate(360deg); } }
+
+/* ---------- effects ---------- */
+.fx-confetti { position: fixed; inset: 0; pointer-events: none; z-index: 9999; overflow: hidden; }
+.fx-confetti i { position: absolute; top: -20px; width: 10px; height: 14px; animation-name: confetti-fall; animation-timing-function: linear; animation-fill-mode: forwards; }
+@keyframes confetti-fall { to { transform: translate(var(--drift), 110vh) rotate(var(--spin)); } }
+.fx-shake { animation: shake .6s; }
+@keyframes shake {
+  10%, 90% { transform: translate(-2px, 1px) rotate(-.5deg); }
+  20%, 80% { transform: translate(4px, -2px) rotate(.5deg); }
+  30%, 50%, 70% { transform: translate(-8px, 3px) rotate(-1deg); }
+  40%, 60% { transform: translate(8px, -3px) rotate(1deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
