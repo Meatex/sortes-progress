@@ -1,15 +1,15 @@
 window.SORTES_STATUS = {
-  "generated": "2026-11-27",
+  "generated": "2026-12-07",
   "overall": {
-    "pct": 9,
-    "permille": 96,
+    "pct": 8,
+    "permille": 88,
     "weight_done": 29,
-    "weight_total": 301,
+    "weight_total": 328,
     "tasks_done": 29,
-    "tasks_total": 191,
-    "side_quests": 16,
+    "tasks_total": 204,
+    "side_quests": 21,
     "started": "2026-10-13",
-    "eta": "2028-01-23"
+    "eta": "2028-06-26"
   },
   "who": {
     "human": 8,
@@ -63,27 +63,27 @@ window.SORTES_STATUS = {
     {
       "id": "M2",
       "name": "AI narrator, memory, debug core",
-      "tasks_total": 30,
+      "tasks_total": 31,
       "tasks_done": 0,
-      "weight_total": 52,
+      "weight_total": 55,
       "weight_done": 0,
       "pct": 0
     },
     {
       "id": "M3",
       "name": "UI polish",
-      "tasks_total": 10,
+      "tasks_total": 11,
       "tasks_done": 0,
-      "weight_total": 16,
+      "weight_total": 17,
       "weight_done": 0,
       "pct": 0
     },
     {
       "id": "M4",
       "name": "grid combat",
-      "tasks_total": 7,
+      "tasks_total": 8,
       "tasks_done": 0,
-      "weight_total": 9,
+      "weight_total": 12,
       "weight_done": 0,
       "pct": 0
     },
@@ -106,6 +106,15 @@ window.SORTES_STATUS = {
       "pct": 0
     },
     {
+      "id": "M6b",
+      "name": "maps and travel",
+      "tasks_total": 9,
+      "tasks_done": 0,
+      "weight_total": 19,
+      "weight_done": 0,
+      "pct": 0
+    },
+    {
       "id": "M7",
       "name": "management and AI rules authoring",
       "tasks_total": 11,
@@ -117,9 +126,9 @@ window.SORTES_STATUS = {
     {
       "id": "M8",
       "name": "art, 5e phase C, packaging",
-      "tasks_total": 9,
+      "tasks_total": 10,
       "tasks_done": 0,
-      "weight_total": 17,
+      "weight_total": 18,
       "weight_done": 0,
       "pct": 0
     },
