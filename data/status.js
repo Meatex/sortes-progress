@@ -195,7 +195,8 @@ window.SORTES_STATUS = {
       "name": "Solo Adventures, AI Companions",
       "blurb": "Play a full tabletop campaign alone, with an AI GM and AI party members who have opinions about your choices.",
       "milestones": [
-        "M6"
+        "M6",
+        "M6b"
       ],
       "pct": 0
     },
