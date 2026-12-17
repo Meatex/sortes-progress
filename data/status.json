@@ -2,23 +2,23 @@
   "generated": "2026-12-17",
   "overall": {
     "pct": 9,
-    "permille": 91,
-    "weight_done": 30,
+    "permille": 94,
+    "weight_done": 31,
     "weight_total": 328,
-    "tasks_done": 30,
+    "tasks_done": 31,
     "tasks_total": 204,
     "side_quests": 21,
     "started": "2026-10-13",
-    "eta": "2028-09-22"
+    "eta": "2028-08-30"
   },
   "who": {
     "human": 9,
-    "agent": 17,
+    "agent": 18,
     "both": 4,
     "delegated": 2
   },
   "current": {
-    "id": "M1.35",
+    "id": "M1.34",
     "milestone": "M1a",
     "milestone_name": "engine core and toy ruleset, playable loop (no AI)",
     "planned_who": "agent"
@@ -46,10 +46,10 @@
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
       "tasks_total": 40,
-      "tasks_done": 6,
+      "tasks_done": 7,
       "weight_total": 64,
-      "weight_done": 6,
-      "pct": 9
+      "weight_done": 7,
+      "pct": 10
     },
     {
       "id": "M1b",
@@ -179,7 +179,7 @@
         "M1a",
         "M1b"
       ],
-      "pct": 23
+      "pct": 24
     },
     {
       "key": "narrator",
@@ -222,6 +222,13 @@
     }
   ],
   "recent": [
+    {
+      "id": "M1.35",
+      "milestone": "M1a",
+      "date": "2026-12-17",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M1.3",
       "milestone": "M1a",
@@ -298,13 +305,6 @@
       "date": "2026-11-12",
       "who": "agent",
       "delegated": false
-    },
-    {
-      "id": "M0.fix-7",
-      "milestone": "M0",
-      "date": "2026-11-12",
-      "who": "agent",
-      "delegated": false
     }
   ],
   "activity": [
@@ -354,7 +354,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     }
   ]
 }
