@@ -168,6 +168,8 @@
     { img: "sleeping-shaq", added: "2026-11-27", alt: "Shaq asleep, then wide awake with glowing eyes", boxes: [
       { x: 3, y: 4, w: 44, h: 46, s: "plain", t: "Working on task {current}" },
       { x: 3, y: 57, w: 44, h: 40, s: "plain", t: "Building a meme website to track {pct}% progress" } ] },
+    { img: "surprised-pikachu", added: "2026-12-17", alt: "Surprised Pikachu", boxes: [
+      { x: 3, y: 3, w: 94, h: 34, s: "plain left", t: "Me: caps how deep a formula can nest\nThe test: adds up a thousand ones\nThe stack:" } ] },
   ];
 
   const PROPHECIES = [
