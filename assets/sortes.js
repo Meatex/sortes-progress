@@ -170,6 +170,7 @@
       { x: 3, y: 57, w: 44, h: 40, s: "plain", t: "Building a meme website to track {pct}% progress" } ] },
     { img: "surprised-pikachu", added: "2026-12-17", alt: "Surprised Pikachu", boxes: [
       { x: 3, y: 3, w: 94, h: 34, s: "plain left", t: "Me: caps how deep a formula can nest\nThe test: adds up a thousand ones\nThe stack:" } ] },
+    { img: "roll-safe", added: "2026-12-19", alt: "Roll safe, tapping head", top: "Can't fail the format check", bottom: "if your line is too long to format" },
   ];
 
   const PROPHECIES = [
