@@ -1,24 +1,24 @@
 window.SORTES_STATUS = {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "overall": {
     "pct": 11,
-    "permille": 116,
-    "weight_done": 39,
-    "weight_total": 335,
-    "tasks_done": 35,
-    "tasks_total": 209,
-    "side_quests": 24,
+    "permille": 119,
+    "weight_done": 40,
+    "weight_total": 336,
+    "tasks_done": 36,
+    "tasks_total": 210,
+    "side_quests": 26,
     "started": "2026-10-13",
-    "eta": "2028-06-13"
+    "eta": "2028-06-08"
   },
   "who": {
-    "human": 11,
+    "human": 12,
     "agent": 20,
     "both": 4,
     "delegated": 2
   },
   "current": {
-    "id": "M1.31b",
+    "id": "M1.31c",
     "milestone": "M1a",
     "milestone_name": "engine core and toy ruleset, playable loop (no AI)",
     "planned_who": "human"
@@ -46,10 +46,10 @@ window.SORTES_STATUS = {
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
       "tasks_total": 40,
-      "tasks_done": 11,
+      "tasks_done": 12,
       "weight_total": 64,
-      "weight_done": 15,
-      "pct": 23
+      "weight_done": 16,
+      "pct": 25
     },
     {
       "id": "M1b",
@@ -144,9 +144,9 @@ window.SORTES_STATUS = {
     {
       "id": "M10",
       "name": "multiplayer and long-delay play",
-      "tasks_total": 20,
+      "tasks_total": 21,
       "tasks_done": 0,
-      "weight_total": 38,
+      "weight_total": 39,
       "weight_done": 0,
       "pct": 0
     },
@@ -179,7 +179,7 @@ window.SORTES_STATUS = {
         "M1a",
         "M1b"
       ],
-      "pct": 33
+      "pct": 34
     },
     {
       "key": "narrator",
@@ -222,6 +222,13 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M1.31b",
+      "milestone": "M1a",
+      "date": "2026-12-24",
+      "who": "human",
+      "delegated": false
+    },
     {
       "id": "M1.4",
       "milestone": "M1a",
@@ -298,13 +305,6 @@ window.SORTES_STATUS = {
       "date": "2026-11-25",
       "who": "both",
       "delegated": false
-    },
-    {
-      "id": "P0.1b",
-      "milestone": "P0",
-      "date": "2026-11-25",
-      "who": "both",
-      "delegated": false
     }
   ],
   "activity": [
@@ -363,6 +363,10 @@ window.SORTES_STATUS = {
     {
       "date": "2026-12-23",
       "count": 2
+    },
+    {
+      "date": "2026-12-24",
+      "count": 1
     }
   ]
 };
