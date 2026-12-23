@@ -171,6 +171,10 @@
     { img: "surprised-pikachu", added: "2026-12-17", alt: "Surprised Pikachu", boxes: [
       { x: 3, y: 3, w: 94, h: 34, s: "plain left", t: "Me: caps how deep a formula can nest\nThe test: adds up a thousand ones\nThe stack:" } ] },
     { img: "roll-safe", added: "2026-12-19", alt: "Roll safe, tapping head", top: "Can't fail the format check", bottom: "if your line is too long to format" },
+    { img: "left-exit", added: "2026-12-23", alt: "Car swerving onto an exit ramp", boxes: [
+      { x: 24, y: 12, w: 22, h: 18, s: "small", t: "Five small functions" },
+      { x: 48, y: 12, w: 24, h: 18, s: "small", t: "Time travel pub rules" },
+      { x: 20, y: 74, w: 50, h: 16, t: "The dev" } ] },
   ];
 
   const PROPHECIES = [

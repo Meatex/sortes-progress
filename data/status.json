@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-23",
   "overall": {
     "pct": 10,
-    "permille": 106,
-    "weight_done": 35,
-    "weight_total": 328,
-    "tasks_done": 33,
-    "tasks_total": 204,
-    "side_quests": 23,
+    "permille": 107,
+    "weight_done": 36,
+    "weight_total": 335,
+    "tasks_done": 34,
+    "tasks_total": 209,
+    "side_quests": 24,
     "started": "2026-10-13",
-    "eta": "2028-07-01"
+    "eta": "2028-08-03"
   },
   "who": {
-    "human": 10,
+    "human": 11,
     "agent": 19,
     "both": 4,
     "delegated": 2
   },
   "current": {
-    "id": "M1.30",
+    "id": "M1.4",
     "milestone": "M1a",
     "milestone_name": "engine core and toy ruleset, playable loop (no AI)",
-    "planned_who": "human"
+    "planned_who": "agent"
   },
   "milestones": [
     {
@@ -46,10 +46,10 @@
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
       "tasks_total": 40,
-      "tasks_done": 9,
+      "tasks_done": 10,
       "weight_total": 64,
-      "weight_done": 11,
-      "pct": 17
+      "weight_done": 12,
+      "pct": 18
     },
     {
       "id": "M1b",
@@ -72,18 +72,18 @@
     {
       "id": "M3",
       "name": "UI polish",
-      "tasks_total": 11,
+      "tasks_total": 12,
       "tasks_done": 0,
-      "weight_total": 17,
+      "weight_total": 18,
       "weight_done": 0,
       "pct": 0
     },
     {
       "id": "M4",
       "name": "grid combat",
-      "tasks_total": 8,
+      "tasks_total": 9,
       "tasks_done": 0,
-      "weight_total": 12,
+      "weight_total": 13,
       "weight_done": 0,
       "pct": 0
     },
@@ -144,9 +144,9 @@
     {
       "id": "M10",
       "name": "multiplayer and long-delay play",
-      "tasks_total": 17,
+      "tasks_total": 20,
       "tasks_done": 0,
-      "weight_total": 33,
+      "weight_total": 38,
       "weight_done": 0,
       "pct": 0
     },
@@ -179,7 +179,7 @@
         "M1a",
         "M1b"
       ],
-      "pct": 29
+      "pct": 30
     },
     {
       "key": "narrator",
@@ -222,6 +222,13 @@
     }
   ],
   "recent": [
+    {
+      "id": "M1.30",
+      "milestone": "M1a",
+      "date": "2026-12-23",
+      "who": "human",
+      "delegated": false
+    },
     {
       "id": "M1.5",
       "milestone": "M1a",
@@ -298,13 +305,6 @@
       "date": "2026-11-22",
       "who": "human",
       "delegated": false
-    },
-    {
-      "id": "P0.8",
-      "milestone": "P0",
-      "date": "2026-11-22",
-      "who": "agent",
-      "delegated": false
     }
   ],
   "activity": [
@@ -358,6 +358,10 @@
     },
     {
       "date": "2026-12-19",
+      "count": 1
+    },
+    {
+      "date": "2026-12-23",
       "count": 1
     }
   ]
