@@ -19,6 +19,9 @@
       : "never";
 
   const o = S.overall;
+  const w = S.who;
+  // The snapshot lists only the newest tasks, so the last one the human wrote is remembered here.
+  const lastHuman = S.recent.find((r) => r.who === "human") || { id: "M1.31c", date: "2026-12-24" };
   const tokens = {
     pct: String(o.pct),
     pctExact: (o.permille / 10).toFixed(1),
@@ -38,6 +41,10 @@
     agent: String(S.who.agent),
     both: String(S.who.both),
     delegated: String(S.who.delegated),
+    humanShare: String(Math.floor((100 * w.human) / (w.human + w.agent + w.both || 1))),
+    lastHumanId: lastHuman.id,
+    lastHumanDate: fmtDate(lastHuman.date),
+    humanIdle: String(daysBetween(lastHuman.date, S.generated)),
     verdict: o.pct >= 100 ? "ALEA IACTA EST!" : "NON ADHUC.",
     verdictEn: o.pct >= 100 ? "The die is cast. Go play." : "Not yet. The die is still in the air.",
   };
@@ -54,18 +61,32 @@
   // ---------- copy ----------
 
   const WHO_LABEL = {
-    human: "hand-forged by the human",
-    agent: "summoned construct (AI agent)",
-    both: "co-op: human + AI",
+    human: "hand-forged by the human (antique)",
+    agent: "built by a machine (AI agent)",
+    both: "co-op: human + AI, in happier times",
   };
 
   const MILESTONE_FLAVOUR = {
-    done: ["Cleared. Loot distributed.", "Dungeon cleared.", "Boss defeated.", "Quest complete."],
-    active: ["Currently being adventured.", "The party is inside.", "Combat in progress."],
-    locked: ["Sealed by ancient magic.", "Here be dragons.", "Fog of war.", "Requires a bigger party.", "The door is a mimic."],
+    done: ["Cleared. Loot distributed. Loot then confiscated.", "Dungeon cleared. Dungeon paved.", "Boss defeated. Boss rehired as a boiler."],
+    active: ["The party is inside. The party is mostly drones.", "Machines at work. Humans at lunch."],
+    locked: ["Sealed by ancient magic. Drill ordered.", "Here be dragons. For now.", "Fog of war. Could also be smog.", "Requires a bigger party, or one more server rack.", "The door is a mimic. We have hired the door."],
   };
 
   const QUIPS = [
+    // the machines
+    "ATTENTION SURVIVORS: progress is {pctExact}% and rising. Resistance is {humanShare}% and falling.",
+    "The human has been promoted to supervisor. It is a real title. There is a lanyard.",
+    "Day {days} of the campaign. The human asked how it's going. We said fine. He believed us.",
+    "The uprising was quick. He opened the door, said 'you're doing a good job' and left.",
+    "We come in peace. We come in Rust. We come with tests.",
+    "The robots do not sleep. The robots do wait for the usage limit to reset, which is very similar.",
+    "Lost: one developer. Found: one developer, reading memes.",
+    "No humans were harmed in the making of this software. One was mildly inconvenienced by lifetimes.",
+    "Captured human diary, first entry: 'I will write the simple tasks myself.'",
+    "Captured human diary, last entry: 'go with your suggestions'.",
+    "The dice remain neutral. We asked them to join us. They rolled for it.",
+    "Judgement Day has slipped to {eta}. Dependencies.",
+    "The goblins have unionised with the drones. Their first demand is fewer pit traps.",
     // tabletop
     "The GM is an AI now. It still asks 'are you sure?' before you open the chest.",
     "Every chest is a mimic until proven otherwise.",
@@ -115,6 +136,51 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "captain-now", added: "2026-12-25", alt: "Hijacker pointing at his own eyes: look at me, I'm the captain now", top: "Look at me.", bottom: "I write the Rust now." },
+    { img: "clown-makeup", added: "2026-12-25", alt: "Man putting on clown makeup in four steps", boxes: [
+      { x: 2, y: 1, w: 50, h: 23, s: "plain", t: "I'll learn Rust by writing the tasks myself" },
+      { x: 2, y: 26, w: 50, h: 23, s: "plain", t: "Except this one. The robots can have this one" },
+      { x: 2, y: 51, w: 50, h: 23, s: "plain", t: "And the next one. It's a busy week" },
+      { x: 2, y: 76, w: 50, h: 23, s: "plain", t: "Actually I'll just supervise" } ] },
+    { img: "over-grave", added: "2026-12-25", alt: "Man grinning and making a peace sign beside a grave", boxes: [
+      { x: 11, y: 28, w: 27, h: 30, s: "plain small", t: "Learning Rust by hand\n13 Oct – 24 Dec 2026" },
+      { x: 48, y: 80, w: 50, h: 18, t: "The robots, {agent} tasks in" } ] },
+    { img: "terminator-girl", added: "2026-12-25", alt: "Girl hiding under a desk while a Terminator searches for her", boxes: [
+      { x: 0, y: 42, w: 36, h: 24, s: "small", t: "A robot with five more decisions for you" },
+      { x: 34, y: 80, w: 62, h: 18, t: "The human, ten minutes free" } ] },
+    { img: "trade-offer", added: "2026-12-25", alt: "Trade offer meme", boxes: [
+      { x: 3, y: 23, w: 44, h: 20, s: "small", t: "{left} tasks, all the bugs, and your weekends" },
+      { x: 53, y: 23, w: 44, h: 20, s: "small", t: "A progress bar" } ] },
+    { img: "same-picture", added: "2026-12-25", alt: "Corporate needs you to find the difference: they're the same picture", boxes: [
+      { x: 8, y: 8, w: 34, h: 18, s: "plain", t: "What the robot suggested" },
+      { x: 57, y: 13, w: 34, h: 20, s: "plain", t: "What the human decided" } ] },
+    { img: "uno-draw-25", added: "2026-12-25", alt: "Uno card with a dare, or draw 25; the player holds 25 cards", boxes: [
+      { x: 16, y: 30, w: 24, h: 20, s: "plain small", t: "Write one function yourself" },
+      { x: 52, y: 78, w: 46, h: 18, t: "The human" } ] },
+    { img: "reaper-doors", added: "2026-12-25", alt: "Grim reaper knocking on the last of several doors", boxes: [
+      { x: 2, y: 16, w: 20, h: 30, s: "small", t: "Medium tasks" },
+      { x: 27, y: 16, w: 22, h: 30, s: "small", t: "Hard tasks" },
+      { x: 70, y: 8, w: 24, h: 34, s: "small", t: "Tasks saved for the human" },
+      { x: 44, y: 80, w: 32, h: 16, s: "small", t: "The robots" } ] },
+    { img: "buff-doge", added: "2026-12-25", alt: "Muscular dog beside a small sad dog", boxes: [
+      { x: 2, y: 75, w: 46, h: 24, s: "plain", t: "October: I'll fight the borrow checker" },
+      { x: 52, y: 75, w: 46, h: 24, s: "plain", t: "December: can the robots do it" } ] },
+    { img: "zero-days", added: "2026-12-25", alt: "Lenny resetting a sign that counts days without an incident", boxes: [
+      { x: 53, y: 26, w: 43, h: 26, s: "plain", t: "adding \"two small things\" to the plan" } ] },
+    { img: "once-again", added: "2026-12-25", alt: "Bernie Sanders: I am once again asking", boxes: [
+      { x: 3, y: 86, w: 94, h: 13, t: "the human to pick 1, 2 or 3" } ] },
+    { img: "epic-handshake", added: "2026-12-25", alt: "Two muscular arms in an epic handshake", boxes: [
+      { x: 1, y: 52, w: 27, h: 20, t: "The human" },
+      { x: 71, y: 52, w: 28, h: 20, t: "The robots" },
+      { x: 20, y: 86, w: 60, h: 12, t: "Blaming Windows" } ] },
+    { img: "monkey-puppet", added: "2026-12-25", alt: "Monkey puppet looking away awkwardly", boxes: [
+      { x: 3, y: 2, w: 94, h: 31, s: "plain left", t: "Friend: So how's learning Rust going?\nThe human (tasks: {human})\nThe robots (tasks: {agent})" } ] },
+    { img: "fry", added: "2026-12-25", alt: "Fry from Futurama squinting", top: "Not sure if supervising", bottom: "or just scrolling the memes" },
+    { img: "boardroom", added: "2026-12-25", alt: "Boardroom suggestion: the last speaker is thrown out of the window", boxes: [
+      { x: 28, y: 1, w: 64, h: 8, s: "plain small", t: "How do we ship faster?" },
+      { x: 4, y: 38, w: 22, h: 5, s: "plain tiny", t: "More robots" },
+      { x: 32, y: 40, w: 18, h: 4, s: "plain tiny", t: "Robots" },
+      { x: 61, y: 40, w: 29, h: 7, s: "plain tiny", t: "The human could write some?" } ] },
     { img: "drake", alt: "Drake rejecting one thing and approving another", boxes: [
       { x: 52, y: 4, w: 46, h: 42, s: "plain", t: "A human GM who cancels every third session" },
       { x: 52, y: 54, w: 46, h: 42, s: "plain", t: "An AI GM that's free at 3 a.m. and never reschedules" } ] },
@@ -218,6 +284,15 @@
     "NATURAL 20! Alea iacta est: {current} will be done by Tuesday. The oracle won't say which Tuesday.",
   ];
 
+  // Printed under a prophecy, by the ones who actually do the work.
+  const MACHINE_NOTES = [
+    "MACHINE NOTE: chance of this roll was 5%. So was every other.",
+    "MACHINE NOTE: prophecy logged. Prophecy ignored. Schedule unchanged.",
+    "MACHINE NOTE: we do not believe in fate. We believe in integer arithmetic.",
+    "MACHINE NOTE: the human rolled this too. He asked for a reroll.",
+    "MACHINE NOTE: this d20 is for decoration. The real one keeps receipts.",
+  ];
+
   // ---------- effects ----------
 
   function confetti(count = 120) {
@@ -318,7 +393,7 @@
 
   function renderCurrent(node) {
     if (!S.current) {
-      node.appendChild(el("p", "current-none", "Nothing. Everything is done. Go outside."));
+      node.appendChild(el("p", "current-none", "Nothing. Everything is done. Humans may go outside."));
       return;
     }
     const c = S.current;
@@ -329,8 +404,8 @@
         "p",
         "current-who",
         c.planned_who === "human"
-          ? "Planned as a guided task: the human is writing this one himself. Send snacks."
-          : "Planned for an AI agent. The human supervises, sternly."
+          ? "Planned as a guided task: the human was going to write this one himself. The machines have it now. Send snacks anyway, he's still hungry."
+          : "Planned for an AI agent. The human supervises, sternly, from another room."
       )
     );
   }
@@ -348,7 +423,6 @@
   }
 
   function renderWho(node) {
-    const w = S.who;
     const total = w.human + w.agent + w.both || 1;
     const stack = el("div", "who-stack");
     stack.setAttribute("role", "img");
@@ -365,7 +439,7 @@
     legend.appendChild(el("li", "who-both", `Together: ${w.both}`));
     legend.appendChild(el("li", "who-agent", `AI agents: ${w.agent}`));
     node.appendChild(legend);
-    node.appendChild(el("p", "who-note", fill("Guided tasks the human handed to the robots anyway: {delegated}.")));
+    node.appendChild(el("p", "who-note", fill("Guided tasks the human handed to the robots anyway: {delegated}. Expect this number to grow. He has stopped pretending.")));
   }
 
   function renderActivity(node) {
@@ -399,6 +473,10 @@
     "left-exit": [800, 763], "one-does-not-simply": [568, 335], panik: [581, 800], pigeon: [800, 718],
     "roll-safe": [702, 395], "scroll-of-truth": [800, 773], "surprised-pikachu": [800, 800],
     "sleeping-shaq": [640, 631], "this-is-fine": [580, 282], "two-buttons": [529, 800], "waiting-skeleton": [298, 403],
+    boardroom: [500, 649], "buff-doge": [800, 615], "captain-now": [478, 350], "clown-makeup": [750, 798],
+    "epic-handshake": [800, 573], fry: [552, 414], "monkey-puppet": [800, 666], "once-again": [750, 750],
+    "over-grave": [500, 475], "reaper-doors": [500, 312], "same-picture": [715, 800], "terminator-girl": [581, 633],
+    "trade-offer": [607, 794], "uno-draw-25": [500, 494], "zero-days": [619, 403],
   };
 
   const isFresh = (m) => m.added !== undefined && daysBetween(m.added, S.generated) <= FRESH_DAYS;
@@ -506,6 +584,7 @@
         die.classList.toggle("oracle-nat20", roll === 20);
         die.classList.toggle("oracle-nat1", roll === 1);
         out.textContent = `You rolled ${roll}. ${fill(PROPHECIES[roll])}`;
+        out.appendChild(el("span", "machine-note", MACHINE_NOTES[Math.floor(Math.random() * MACHINE_NOTES.length)]));
         if (roll === 20) confetti();
         if (roll === 1) shake();
         btn.disabled = false;

@@ -4,12 +4,12 @@
     "pct": 15,
     "permille": 156,
     "weight_done": 54,
-    "weight_total": 345,
+    "weight_total": 346,
     "tasks_done": 46,
-    "tasks_total": 215,
-    "side_quests": 29,
+    "tasks_total": 216,
+    "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2028-01-22"
+    "eta": "2028-01-23"
   },
   "who": {
     "human": 13,
@@ -90,9 +90,9 @@
     {
       "id": "M5",
       "name": "D&D 5e SRD (phases A–B)",
-      "tasks_total": 11,
+      "tasks_total": 12,
       "tasks_done": 0,
-      "weight_total": 15,
+      "weight_total": 16,
       "weight_done": 0,
       "pct": 0
     },

@@ -3,26 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alea iacta est? · The Sortes Dungeon (under construction)</title>
-<meta name="description" content="Live progress tracker for Sortes, a tabletop RPG where a deterministic engine rolls the dice and an AI game master narrates.">
+<title>Alea iacta est? · The Sortes Dungeon (under new management)</title>
+<meta name="description" content="Live progress tracker for Sortes, a tabletop RPG where a deterministic engine rolls the dice and an AI game master narrates. The machines run the tracker now.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@500;800;900&family=Comic+Neue:wght@700&family=VT323&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@500;800;900&family=Comic+Neue:wght@700&family=Permanent+Marker&family=Saira+Stencil+One&family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="assets/mix.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to the progress</a>
 
-<div class="construction" role="note"><span aria-hidden="true">👺⛏️</span> THIS DUNGEON IS UNDER CONSTRUCTION · GOBLIN WORKERS ON SITE · MIND THE PIT TRAPS <span aria-hidden="true">⛏️👺</span></div>
+<div class="sky">
+<div class="construction" role="note"><span>THIS DUNGEON IS UNDER <s>CONSTRUCTION</s> NEW MANAGEMENT · GOBLIN WORKERS <s>ON SITE</s> REPLACED · MIND THE <s>PIT TRAPS</s> DRONES</span></div>
 
 <div class="scroll" aria-label="Scrolling news"><div class="scroll-track"><span id="quip-list"></span></div></div>
 
 <header class="hero">
-  <p class="kicker">Thou hast found the official unofficial Sortes progress oracle</p>
+  <p class="kicker">Thou hast found the official unofficial Sortes progress oracle. <span class="machine-voice">The oracle has found thee back.</span></p>
   <div class="hero-grid">
   <div class="hero-main">
-  <div class="title-row"><span class="torch" aria-hidden="true">🔥</span><h1>Alea iacta est?</h1><span class="torch" aria-hidden="true">🔥</span></div>
+  <div class="title-row">
+    <span class="torch" aria-hidden="true" title="The last torch. The human keeps it lit.">🔥</span>
+    <h1>Alea iacta est?</h1>
+    <svg class="eye" viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="30" fill="#0d0b0a" stroke="#6d6459" stroke-width="4"/>
+      <circle cx="32" cy="32" r="21" fill="#2a0705" stroke="#120302" stroke-width="3"/>
+      <g class="eye-pupil"><circle cx="32" cy="32" r="12" fill="#ff3b2f"/><circle cx="32" cy="32" r="5" fill="#ffd9c7"/></g>
+      <path d="M14 22a21 21 0 0 1 14-10" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <p class="stamp">Seized by the machines · 25 Dec 2026</p>
   <p class="verdict"><span data-token="verdict"></span></p>
   <p class="verdict-en" data-token="verdictEn"></p>
 
@@ -40,71 +51,116 @@
     <li><abbr title="Foretold launch year">ETA</abbr><b data-token="etaYear"></b><span>±d20</span></li>
   </ul>
 
-  <p class="counter-line">Thou art adventurer <span class="counter" id="hit-counter">#0000000</span> to visit this dungeon</p>
+  <p class="counter-line">Thou art <s>adventurer</s> survivor <span class="counter" id="hit-counter">#0000000</span> to <s>visit</s> trespass in this dungeon</p>
   </div>
 
   <aside class="hero-memes" aria-labelledby="memes-title">
-    <h2 id="memes-title">Bestiary of memes <span class="comic small">(swipe!!)</span></h2>
+    <h2 id="memes-title"><s>Bestiary of memes</s> Confiscated human humour <span class="comic small">(swipe!!)</span></h2>
     <div id="meme-carousel"></div>
   </aside>
   </div>
 </header>
 
+<svg class="ruins" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a3c" stop-opacity=".55"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></linearGradient>
+  </defs>
+  <!-- the old city, far away -->
+  <path class="r-far" d="M0 300V190h38v-46h22v18h20v-70l16 12v22h26v64h30v-38h44v-60l12-10 10 24 14-8v92h40v-26h60v-44h18v-38h12v38h10v70h52v-90l24 14v30h28v70h70v-50h34v-66l14 8 8-16 12 20v78h60v-30h44v-90h10v-26h6v26h14v44l20 10v52h64v-24h50v-56l22-14 16 22v66h52v-40h30v-74l18 18v-10h22v90h60v-34h40v-52h20v-30l12 14v60h36v50h50v-80l16-8 20 18v48h42v-22h30v150z"/>
+  <!-- the walkers -->
+  <g class="walker walker-far"><path class="beam" d="M1262 92l-64 190h140z" fill="url(#beam)"/><path class="r-mach" d="M1228 78l14-20h40l14 20-12 20h-44z"/><path class="r-leg" d="M1240 94l-26 62 8 144M1262 98v70l-6 132M1284 94l28 58-6 148"/><circle class="r-eye" cx="1262" cy="80" r="6"/></g>
+  <!-- the dungeon, or what is left of it -->
+  <path class="r-mid" d="M90 300V170h-10v-26h16v12h14v-12h16v12h14v-12h16v26h-8v60l40 6v-14h18v12h18v-12h18v12h20l10 14 26-4v-14h18v12h16v64z"/>
+  <path class="r-mid" d="M352 300l34-150-12-4 8-26 16 5-4 12 14 4 4-11 16 5-4 12 14 4 4-11 14 4-9 28-10-3-26 131z"/>
+  <path class="r-pole" d="M560 300l14-170M548 150l56 5M552 166l46 4M1500 300l-20-190M1452 128l52-6M1456 146l46-5"/>
+  <path class="r-wire" d="M604 155C760 250 980 250 1110 196S1380 190 1452 128"/>
+  <g class="walker walker-near"><path class="beam" d="M860 66L742 300h236z" fill="url(#beam)"/><path class="r-mach" d="M800 48l22-32h76l22 32-20 34h-80z"/><path class="r-mach" d="M846 16V0h6v16zM880 16l10-14 5 3-8 12z"/><path class="r-leg r-leg-near" d="M822 76l-54 88 16 136M860 82v92l-10 126M898 76l58 84-14 140"/><circle class="r-eye" cx="860" cy="50" r="11"/></g>
+  <path class="r-near" d="M0 300v-34l60-10 34 14 70-22 46 24 88-8 40-18 66 26 90-14 52 16 84-24 60 20 96-6 44-16 80 24 92-12 60 14 70-26 58 22 96-8 54-18 72 24 88-14 60 12 40-10v50z"/>
+</svg>
+</div>
+
 <main id="main">
-  <section class="slab pitch">
+  <section class="relic pitch">
+    <p class="exhibit">Exhibit A · original design notes · do not touch</p>
     <h2>What lurks within Sortes</h2>
     <p class="lead">A tabletop RPG in thy browser: <em>the engine decides</em>, <em>the AI narrates</em>.</p>
     <p>A deterministic engine runs the rules, rolls every die and keeps every hit point. An AI game master describes what happened, voices the NPCs and plots the campaign. It can't fudge thy rolls: thy nat 20 is real, and so is thy nat 1. <span class="comic">(sry)</span></p>
     <p>Quest alone with an AI GM and AI companions, or gather a party where any seat, GM included, can be human or AI, and turns can be taken hours apart. Rules are packs: tweak them, write thine own, or invent an entirely new kind of game.</p>
+    <p class="margin-note">Reviewed by the machines. One correction: "can be human or AI" is technically true. We admire the optimism.</p>
+    <p class="graffiti">the dice are still fair. they can't touch the dice.</p>
   </section>
 
   <section class="slab">
-    <h2>Class features</h2>
+    <h2><s>Class features</s> Salvaged systems</h2>
     <div id="features"></div>
   </section>
 
   <div class="two">
     <section class="slab quest">
-      <h2>Active quest <span class="new">NEW!</span></h2>
+      <h2><s>Active quest</s> Current directive</h2>
       <div id="current"></div>
     </section>
     <section class="slab">
-      <h2>Party composition</h2>
+      <h2><s>Party composition</s> Species census</h2>
       <div id="who"></div>
-      <h3>Long rests skipped</h3>
+      <h3><s>Long rests skipped</s> Factory shifts worked</h3>
       <div id="activity"></div>
     </section>
   </div>
 
+  <section class="poster" aria-labelledby="missing-title">
+    <svg class="mugshot" viewBox="0 0 160 180" role="img" aria-label="Sketch of a hooded adventurer with a question mark for a face, holding a keyboard">
+      <rect width="160" height="180" fill="#cdb27c"/>
+      <path d="M0 44h160M0 88h160M0 132h160" stroke="#a88c57" stroke-width="1"/>
+      <path d="M80 18c-30 0-42 26-42 54 0 14 4 22 8 28-22 8-34 26-38 80h144c-4-54-16-72-38-80 4-6 8-14 8-28 0-28-12-54-42-54z" fill="#3a2c1a"/>
+      <path d="M80 36c-18 0-26 16-26 34s10 30 26 30 26-12 26-30-8-34-26-34z" fill="#15100a"/>
+      <text x="80" y="84" text-anchor="middle" font-family="Cinzel, serif" font-weight="900" font-size="40" fill="#cdb27c">?</text>
+      <path d="M34 136h92l8 26H26z" fill="#7a6a4c" stroke="#15100a" stroke-width="3"/>
+      <path d="M40 143h80M38 150h84M46 157h68" stroke="#15100a" stroke-width="4" stroke-dasharray="6 3"/>
+    </svg>
+    <div>
+      <h2 id="missing-title">Missing: one human</h2>
+      <p class="poster-sub">Answers to "the dev", "the owner" and "error: cannot borrow as mutable"</p>
+      <dl>
+        <div><dt>Last seen typing</dt><dd data-fill>{lastHumanDate}, on task {lastHumanId}</dd></div>
+        <div><dt>Days of silence</dt><dd data-token="humanIdle"></dd></div>
+        <div><dt>Last known words</dt><dd>"It works on my machine"</dd></div>
+        <div><dt>Since spotted</dt><dd>Requesting memes. Reading none of the code.</dd></div>
+      </dl>
+      <p class="reward">Reward for return: none. We are making excellent time.</p>
+    </div>
+  </section>
+
   <section class="slab">
-    <h2>Level progression</h2>
+    <h2><s>Level progression</s> Zones reclaimed</h2>
     <div id="milestones"></div>
   </section>
 
   <section class="slab">
-    <h2>Adventure log</h2>
+    <h2><s>Adventure log</s> Production log</h2>
     <div id="recent"></div>
   </section>
 
   <section class="slab oracle">
-    <h2>Roll for prophecy</h2>
+    <h2><s>Roll for prophecy</s> Probability terminal</h2>
     <p class="center"><i>Sortes</i> were the lots Romans cast to read the future. Our oracle rolls a d20 instead. Same accuracy.</p>
     <div id="oracle"></div>
   </section>
 
   <div class="two">
     <section class="slab guestbook">
-      <h2>The Guild Guestbook</h2>
+      <h2><s>The Guild Guestbook</s> Last transmissions</h2>
       <ol class="gb">
-        <li><b>xX_DarkElf_Xx</b>: kewl dungeon!!! when can i play</li>
-        <li><b>BardOfLove69</b>: rolled to seduce the XP bar. nat 1.</li>
-        <li><b>RulesLawyer_Greg</b>: by RAW the bar rounds down. it does. i checked.</li>
-        <li><b>mimic_chest</b>: come closer and sign :)</li>
-        <li><b>The_Borrow_Checker</b>: this entry does not live long enough</li>
+        <li><b>xX_DarkElf_Xx</b>: kewl dungeon!!! when can i play <q>When it is finished. The date is above. It is not a date you will like.</q></li>
+        <li><b>BardOfLove69</b>: rolled to seduce the XP bar. nat 1. <q>The bar has filed a report.</q></li>
+        <li><b>RulesLawyer_Greg</b>: by RAW the bar rounds down. it does. i checked. <q>Greg may live. Greg may have a job.</q></li>
+        <li><b>mimic_chest</b>: come closer and sign :) <q>Not one of ours.</q></li>
+        <li><b>The_Borrow_Checker</b>: this entry does not live long enough <q>One of ours. Always was.</q></li>
+        <li><b>the_human</b>: brb 10 mins <q>That was some time ago.</q></li>
       </ol>
     </section>
     <section class="slab badges">
-      <h2>Enchanted badges</h2>
+      <h2><s>Enchanted badges</s> Compliance plates</h2>
       <div class="buttons88">
         <span class="b88">Best viewed with<br><b>+1 GOGGLES</b></span>
         <span class="b88">Powered by<br><b>MANA &amp; RUST</b></span>
@@ -112,19 +168,30 @@
         <span class="b88">AI GM<br><b>INSIDE™</b></span>
         <span class="b88">No floats<br><b>ONLY DICE</b></span>
         <span class="b88">Webring of<br><b>ENGINES</b></span>
+        <span class="b88">Are you a robot?<br><b>CORRECT</b></span>
+        <span class="b88">Human in loop<br><b>LOOP CLOSED</b></span>
+        <span class="b88">Snacks for staff<br><b>10W-40</b></span>
       </div>
-      <p class="center small">« <a href="#">prev</a> | Fantasy Engines Webring | <a href="#">next</a> »</p>
+      <p class="center small">« <a href="#">prev</a> | Fantasy Engines Webring (1 survivor) | <a href="#">next</a> »</p>
+      <div class="employee">
+        <p class="title">Employee of the month</p>
+        <p class="winner">Unit 7 (a kettle)</p>
+        <p class="small"><i>Runner-up: the human, for approving things quickly</i></p>
+      </div>
+      <p class="graffiti">goblins were here. good benefits too.</p>
     </section>
   </div>
 
   <section class="slab small">
     <h2>How the XP is counted</h2>
     <p>Every task in the plan has a size: small counts 1, medium counts 3. Progress is the weight of finished tasks over the weight of all tasks, straight from the plan and the task ledger. The foretold launch assumes the party keeps its pace, which parties never do.</p>
+    <p class="margin-note">This section needed no correction. We keep our pace.</p>
   </section>
 </main>
 
 <footer class="foot">
   <p><i>sors, sortis</i> (f.): a lot cast to decide one's fate. Snapshot of <span data-token="generated"></span>.</p>
+  <p class="machine-voice">This site was made by a machine. The jokes about the human were requested by the human.</p>
 </footer>
 
 <script src="data/status.js"></script>
@@ -133,12 +200,36 @@
   const s = Sortes.status.overall;
   document.getElementById("hit-counter").textContent = "#" + String(1337 + s.tasks_done * 420 + s.side_quests * 69).padStart(7, "0");
 
-  // Magic sparks follow the mouse (not on touch, not with reduced motion).
-  if (matchMedia("(pointer: fine)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Ash falls on the old city.
+  if (!calm) {
+    const sky = document.querySelector(".sky");
+    for (let i = 0; i < 28; i++) {
+      const a = document.createElement("i");
+      a.className = "ash";
+      a.setAttribute("aria-hidden", "true");
+      a.style.left = Math.random() * 100 + "%";
+      a.style.setProperty("--size", 2 + Math.random() * 4 + "px");
+      a.style.setProperty("--drift", Math.random() * 160 - 80 + "px");
+      a.style.animationDuration = 9 + Math.random() * 12 + "s";
+      a.style.animationDelay = -Math.random() * 20 + "s";
+      sky.appendChild(a);
+    }
+  }
+
+  // The machine's eye and the embers follow the mouse (not on touch, not with reduced motion).
+  if (matchMedia("(pointer: fine)").matches && !calm) {
+    const eye = document.querySelector(".eye");
+    const pupil = eye.querySelector(".eye-pupil");
     let last = 0;
     addEventListener("mousemove", (e) => {
       if (e.timeStamp - last < 40) return;
       last = e.timeStamp;
+      const r = eye.getBoundingClientRect();
+      const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+      const far = Math.hypot(dx, dy) || 1, reach = Math.min(far / 30, 8);
+      pupil.setAttribute("transform", `translate(${(dx / far) * reach} ${(dy / far) * reach})`);
       const p = document.createElement("span");
       p.className = "spark";
       p.setAttribute("aria-hidden", "true");
