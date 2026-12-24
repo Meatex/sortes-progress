@@ -2,14 +2,14 @@ window.SORTES_STATUS = {
   "generated": "2026-12-24",
   "overall": {
     "pct": 13,
-    "permille": 139,
+    "permille": 137,
     "weight_done": 47,
-    "weight_total": 337,
+    "weight_total": 343,
     "tasks_done": 41,
-    "tasks_total": 211,
-    "side_quests": 28,
+    "tasks_total": 213,
+    "side_quests": 29,
     "started": "2026-10-13",
-    "eta": "2028-03-12"
+    "eta": "2028-03-21"
   },
   "who": {
     "human": 13,
@@ -144,9 +144,9 @@ window.SORTES_STATUS = {
     {
       "id": "M10",
       "name": "multiplayer and long-delay play",
-      "tasks_total": 21,
+      "tasks_total": 23,
       "tasks_done": 0,
-      "weight_total": 39,
+      "weight_total": 45,
       "weight_done": 0,
       "pct": 0
     },
