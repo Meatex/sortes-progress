@@ -136,6 +136,7 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "roll-safe", added: "2026-12-25", alt: "Roll safe, tapping head", top: "Can't get hit", bottom: "if you're too dizzy to stand (rules as written, briefly)" },
     { img: "captain-now", added: "2026-12-25", alt: "Hijacker pointing at his own eyes: look at me, I'm the captain now", top: "Look at me.", bottom: "I write the Rust now." },
     { img: "clown-makeup", added: "2026-12-25", alt: "Man putting on clown makeup in four steps", boxes: [
       { x: 2, y: 1, w: 50, h: 23, s: "plain", t: "I'll learn Rust by writing the tasks myself" },
