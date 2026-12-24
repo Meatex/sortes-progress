@@ -175,6 +175,9 @@
       { x: 24, y: 12, w: 22, h: 18, s: "small", t: "Five small functions" },
       { x: 48, y: 12, w: 24, h: 18, s: "small", t: "Time travel pub rules" },
       { x: 20, y: 74, w: 50, h: 16, t: "The dev" } ] },
+    { img: "drake", added: "2026-12-24", alt: "Drake rejecting one thing and approving another", boxes: [
+      { x: 52, y: 4, w: 46, h: 42, s: "plain", t: "Deleting things by deleting them" },
+      { x: 52, y: 54, w: 46, h: 42, s: "plain", t: "Deleting things by inserting the word \"delete\"" } ] },
     { img: "panik", added: "2026-12-24", alt: "Panik, kalm, panik", boxes: [
       { x: 3, y: 4, w: 43, h: 28, s: "plain", t: "4 tests, 4 failed" },
       { x: 3, y: 37, w: 43, h: 28, s: "plain", t: "The code looks perfect" },
