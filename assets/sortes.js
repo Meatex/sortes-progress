@@ -175,6 +175,11 @@
       { x: 24, y: 12, w: 22, h: 18, s: "small", t: "Five small functions" },
       { x: 48, y: 12, w: 24, h: 18, s: "small", t: "Time travel pub rules" },
       { x: 20, y: 74, w: 50, h: 16, t: "The dev" } ] },
+    { img: "gru", added: "2026-12-24", alt: "Gru presenting a plan that backfires", boxes: [
+      { x: 30, y: 8, w: 17, h: 36, s: "plain small", t: "Stop homebrew rules from freezing the game" },
+      { x: 79, y: 8, w: 17, h: 36, s: "plain small", t: "Measure how slow each one is" },
+      { x: 30, y: 58, w: 17, h: 36, s: "plain small", t: "The measuring crashes the server" },
+      { x: 79, y: 58, w: 17, h: 36, s: "plain small", t: "The measuring crashes the server" } ] },
     { img: "pigeon", added: "2026-12-24", alt: "Man pointing at a butterfly asking is this a pigeon", boxes: [
       { x: 60, y: 8, w: 38, h: 16, t: "A cellar" },
       { x: 4, y: 52, w: 50, h: 14, t: "Fireball" },
