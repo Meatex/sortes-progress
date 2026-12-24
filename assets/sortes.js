@@ -175,6 +175,10 @@
       { x: 24, y: 12, w: 22, h: 18, s: "small", t: "Five small functions" },
       { x: 48, y: 12, w: 24, h: 18, s: "small", t: "Time travel pub rules" },
       { x: 20, y: 74, w: 50, h: 16, t: "The dev" } ] },
+    { img: "pigeon", added: "2026-12-24", alt: "Man pointing at a butterfly asking is this a pigeon", boxes: [
+      { x: 60, y: 8, w: 38, h: 16, t: "A cellar" },
+      { x: 4, y: 52, w: 50, h: 14, t: "Fireball" },
+      { x: 0, y: 80, w: 100, h: 18, t: "Does this get a Dexterity save?" } ] },
     { img: "drake", added: "2026-12-24", alt: "Drake rejecting one thing and approving another", boxes: [
       { x: 52, y: 4, w: 46, h: 42, s: "plain", t: "Deleting things by deleting them" },
       { x: 52, y: 54, w: 46, h: 42, s: "plain", t: "Deleting things by inserting the word \"delete\"" } ] },
