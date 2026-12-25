@@ -1,24 +1,24 @@
 {
   "generated": "2026-12-25",
   "overall": {
-    "pct": 21,
-    "permille": 217,
-    "weight_done": 76,
+    "pct": 22,
+    "permille": 228,
+    "weight_done": 80,
     "weight_total": 350,
-    "tasks_done": 62,
+    "tasks_done": 64,
     "tasks_total": 220,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-09-14"
+    "eta": "2027-08-28"
   },
   "who": {
     "human": 13,
-    "agent": 45,
+    "agent": 47,
     "both": 4,
-    "delegated": 8
+    "delegated": 9
   },
   "current": {
-    "id": "M1.36",
+    "id": "M1.37",
     "milestone": "M1a",
     "milestone_name": "engine core and toy ruleset, playable loop (no AI)",
     "planned_who": "agent"
@@ -46,10 +46,10 @@
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
       "tasks_total": 47,
-      "tasks_done": 38,
+      "tasks_done": 40,
       "weight_total": 71,
-      "weight_done": 52,
-      "pct": 73
+      "weight_done": 56,
+      "pct": 78
     },
     {
       "id": "M1b",
@@ -179,7 +179,7 @@
         "M1a",
         "M1b"
       ],
-      "pct": 69
+      "pct": 73
     },
     {
       "key": "narrator",
@@ -224,6 +224,20 @@
   "recent": [
     {
       "id": "M1.45",
+      "milestone": "M1a",
+      "date": "2026-12-25",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M1.24",
+      "milestone": "M1a",
+      "date": "2026-12-25",
+      "who": "agent",
+      "delegated": true
+    },
+    {
+      "id": "M1.36",
       "milestone": "M1a",
       "date": "2026-12-25",
       "who": "agent",
@@ -287,20 +301,6 @@
     },
     {
       "id": "M1.29",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.14",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": true
-    },
-    {
-      "id": "M1.13",
       "milestone": "M1a",
       "date": "2026-12-25",
       "who": "agent",
@@ -370,7 +370,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 17
+      "count": 19
     }
   ]
 }
