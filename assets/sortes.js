@@ -139,7 +139,7 @@
     { img: "bike-fall", added: "2026-12-26", alt: "Man pushes a stick into his own bicycle wheel, then lies on the ground", boxes: [
       { x: 36, y: 3, w: 61, h: 11, s: "plain", t: "Hero: rewinds time to undo a mistake" },
       { x: 36, y: 35, w: 61, h: 9, s: "plain", t: "Hero's old order: still in the queue" },
-      { x: 3, y: 68, w: 60, h: 11, s: "plain", t: "Makes the same mistake, now with fresh dice" } ] },
+      { x: 18, y: 69, w: 80, h: 7, s: "plain", t: "Makes it again, with fresh dice" } ] },
     { img: "roll-safe", added: "2026-12-26", alt: "Roll safe, tapping head", top: "The monster can't attack you", bottom: "if you take a nap first" },
     { img: "panik", added: "2026-12-26", alt: "Panik, kalm, panik", boxes: [
       { x: 3, y: 8, w: 43, h: 24, s: "plain", t: "The rat runs from the fight" },
@@ -495,6 +495,7 @@
 
   // Pixel size of each template in memes/, so a figure can be sized before its image loads.
   const MEME_SIZE = {
+    "bike-fall": [500, 680],
     "always-has-been": [800, 450], batman: [400, 387], "change-my-mind": [482, 361], distracted: [800, 533],
     drake: [800, 800], "expanding-brain": [570, 800], gru: [700, 449], harold: [480, 601],
     "left-exit": [800, 763], "one-does-not-simply": [568, 335], panik: [581, 800], pigeon: [800, 718],
