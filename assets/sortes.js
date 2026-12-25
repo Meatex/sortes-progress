@@ -136,6 +136,7 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "roll-safe", added: "2026-12-26", alt: "Roll safe, tapping head", top: "The monster can't attack you", bottom: "if you take a nap first" },
     { img: "panik", added: "2026-12-26", alt: "Panik, kalm, panik", boxes: [
       { x: 3, y: 8, w: 43, h: 24, s: "plain", t: "The rat runs from the fight" },
       { x: 3, y: 37, w: 43, h: 28, s: "plain", t: "There is no fight" },
