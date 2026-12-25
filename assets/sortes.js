@@ -137,7 +137,7 @@
   const FRESH_DAYS = 14;
   const MEMES = [
     { img: "surprised-pikachu", added: "2026-12-25", alt: "Surprised Pikachu", boxes: [
-      { x: 3, y: 3, w: 94, h: 34, s: "plain left", t: "Hero: is named Will\nHero: \"I will hit the archer\"\nMachine: \"Stop hitting yourself.\"" } ] },
+      { x: 3, y: 13, w: 94, h: 26, s: "plain left", t: "Hero: is named Will\nHero: \"I will hit the archer\"\nMachine: \"Stop hitting yourself.\"" } ] },
     { img: "expanding-brain", added: "2026-12-25", alt: "Expanding brain, four levels", boxes: [
       { x: 2, y: 2, w: 46, h: 22, s: "plain", t: "Hit a rat by saying so" },
       { x: 2, y: 27, w: 46, h: 22, s: "plain", t: "Hit a rat with dice" },
