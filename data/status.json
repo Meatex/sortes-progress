@@ -1,27 +1,27 @@
 {
   "generated": "2026-12-25",
   "overall": {
-    "pct": 22,
-    "permille": 228,
-    "weight_done": 80,
+    "pct": 24,
+    "permille": 245,
+    "weight_done": 86,
     "weight_total": 350,
-    "tasks_done": 64,
+    "tasks_done": 66,
     "tasks_total": 220,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-08-28"
+    "eta": "2027-08-06"
   },
   "who": {
     "human": 13,
-    "agent": 47,
+    "agent": 49,
     "both": 4,
     "delegated": 9
   },
   "current": {
-    "id": "M1.37",
+    "id": "M1.19",
     "milestone": "M1a",
     "milestone_name": "engine core and toy ruleset, playable loop (no AI)",
-    "planned_who": "agent"
+    "planned_who": "human"
   },
   "milestones": [
     {
@@ -46,10 +46,10 @@
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
       "tasks_total": 47,
-      "tasks_done": 40,
+      "tasks_done": 42,
       "weight_total": 71,
-      "weight_done": 56,
-      "pct": 78
+      "weight_done": 62,
+      "pct": 87
     },
     {
       "id": "M1b",
@@ -179,7 +179,7 @@
         "M1a",
         "M1b"
       ],
-      "pct": 73
+      "pct": 80
     },
     {
       "key": "narrator",
@@ -222,6 +222,20 @@
     }
   ],
   "recent": [
+    {
+      "id": "M1.7",
+      "milestone": "M1a",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M1.37",
+      "milestone": "M1a",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M1.45",
       "milestone": "M1a",
@@ -287,20 +301,6 @@
     },
     {
       "id": "M1.39",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.15",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.29",
       "milestone": "M1a",
       "date": "2026-12-25",
       "who": "agent",
@@ -371,6 +371,10 @@
     {
       "date": "2026-12-25",
       "count": 19
+    },
+    {
+      "date": "2026-12-26",
+      "count": 2
     }
   ]
 }
