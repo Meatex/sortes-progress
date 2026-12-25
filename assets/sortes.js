@@ -136,6 +136,11 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "expanding-brain", added: "2026-12-25", alt: "Expanding brain, four levels", boxes: [
+      { x: 2, y: 2, w: 46, h: 22, s: "plain", t: "Hit a rat by saying so" },
+      { x: 2, y: 27, w: 46, h: 22, s: "plain", t: "Hit a rat with dice" },
+      { x: 2, y: 52, w: 46, h: 22, s: "plain", t: "Hit a rat with an app" },
+      { x: 2, y: 77, w: 46, h: 22, s: "plain", t: "1,244 automated tests, so one hero can hit one rat" } ] },
     { img: "harold", added: "2026-12-25", alt: "Hide the pain Harold", top: "Healer fails the roll", bottom: "\"She swings wide of the patient\"" },
     { img: "pigeon", added: "2026-12-25", alt: "Man pointing at a butterfly asking is this a pigeon", boxes: [
       { x: 60, y: 8, w: 38, h: 16, t: "A goblin" },
