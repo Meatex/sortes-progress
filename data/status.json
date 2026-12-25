@@ -1,24 +1,24 @@
 {
   "generated": "2026-12-26",
   "overall": {
-    "pct": 25,
-    "permille": 251,
-    "weight_done": 88,
-    "weight_total": 350,
-    "tasks_done": 68,
-    "tasks_total": 220,
+    "pct": 26,
+    "permille": 266,
+    "weight_done": 94,
+    "weight_total": 353,
+    "tasks_done": 70,
+    "tasks_total": 221,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-08-03"
+    "eta": "2027-07-17"
   },
   "who": {
     "human": 13,
-    "agent": 51,
+    "agent": 53,
     "both": 4,
     "delegated": 11
   },
   "current": {
-    "id": "M1.40",
+    "id": "M1.53",
     "milestone": "M1a",
     "milestone_name": "engine core and toy ruleset, playable loop (no AI)",
     "planned_who": "agent"
@@ -45,11 +45,11 @@
     {
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
-      "tasks_total": 47,
-      "tasks_done": 44,
-      "weight_total": 71,
-      "weight_done": 64,
-      "pct": 90
+      "tasks_total": 48,
+      "tasks_done": 46,
+      "weight_total": 74,
+      "weight_done": 70,
+      "pct": 94
     },
     {
       "id": "M1b",
@@ -179,7 +179,7 @@
         "M1a",
         "M1b"
       ],
-      "pct": 82
+      "pct": 85
     },
     {
       "key": "narrator",
@@ -223,6 +223,13 @@
   ],
   "recent": [
     {
+      "id": "M1.25",
+      "milestone": "M1a",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
+    {
       "id": "M1.19",
       "milestone": "M1a",
       "date": "2026-12-26",
@@ -231,6 +238,13 @@
     },
     {
       "id": "M1.7",
+      "milestone": "M1a",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M1.40",
       "milestone": "M1a",
       "date": "2026-12-26",
       "who": "agent",
@@ -287,20 +301,6 @@
     },
     {
       "id": "M1.17",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": true
-    },
-    {
-      "id": "M1.6",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": true
-    },
-    {
-      "id": "M1.31a",
       "milestone": "M1a",
       "date": "2026-12-25",
       "who": "agent",
@@ -374,7 +374,7 @@
     },
     {
       "date": "2026-12-26",
-      "count": 4
+      "count": 6
     }
   ]
 }
