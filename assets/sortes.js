@@ -136,6 +136,7 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "harold", added: "2026-12-25", alt: "Hide the pain Harold", top: "Healer fails the roll", bottom: "\"She swings wide of the patient\"" },
     { img: "pigeon", added: "2026-12-25", alt: "Man pointing at a butterfly asking is this a pigeon", boxes: [
       { x: 60, y: 8, w: 38, h: 16, t: "A goblin" },
       { x: 4, y: 52, w: 50, h: 14, t: "The machine, told to open the door" },
