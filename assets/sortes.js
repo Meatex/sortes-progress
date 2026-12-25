@@ -136,6 +136,11 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "gru", added: "2026-12-25", alt: "Gru presenting a plan that backfires", boxes: [
+      { x: 30, y: 8, w: 17, h: 36, s: "plain small", t: "Let homebrew decide who acts next" },
+      { x: 79, y: 8, w: 17, h: 36, s: "plain small", t: "Homebrew says: me" },
+      { x: 30, y: 58, w: 17, h: 36, s: "plain small", t: "\"Me again. Forever.\"" },
+      { x: 79, y: 58, w: 17, h: 36, s: "plain small", t: "\"Me again. Forever.\"" } ] },
     { img: "surprised-pikachu", added: "2026-12-25", alt: "Surprised Pikachu", boxes: [
       { x: 3, y: 13, w: 94, h: 26, s: "plain left", t: "Hero: is named Will\nHero: \"I will hit the archer\"\nMachine: \"Stop hitting yourself.\"" } ] },
     { img: "expanding-brain", added: "2026-12-25", alt: "Expanding brain, four levels", boxes: [
