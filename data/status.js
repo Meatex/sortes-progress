@@ -2,26 +2,26 @@ window.SORTES_STATUS = {
   "generated": "2026-12-25",
   "overall": {
     "pct": 19,
-    "permille": 191,
-    "weight_done": 67,
+    "permille": 197,
+    "weight_done": 69,
     "weight_total": 350,
-    "tasks_done": 55,
+    "tasks_done": 57,
     "tasks_total": 220,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-10-29"
+    "eta": "2027-10-18"
   },
   "who": {
     "human": 13,
-    "agent": 38,
+    "agent": 40,
     "both": 4,
-    "delegated": 5
+    "delegated": 6
   },
   "current": {
-    "id": "M1.52",
+    "id": "M1.31a",
     "milestone": "M1a",
     "milestone_name": "engine core and toy ruleset, playable loop (no AI)",
-    "planned_who": "agent"
+    "planned_who": "human"
   },
   "milestones": [
     {
@@ -46,10 +46,10 @@ window.SORTES_STATUS = {
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
       "tasks_total": 47,
-      "tasks_done": 31,
+      "tasks_done": 33,
       "weight_total": 71,
-      "weight_done": 43,
-      "pct": 60
+      "weight_done": 45,
+      "pct": 63
     },
     {
       "id": "M1b",
@@ -179,7 +179,7 @@ window.SORTES_STATUS = {
         "M1a",
         "M1b"
       ],
-      "pct": 60
+      "pct": 62
     },
     {
       "key": "narrator",
@@ -222,6 +222,20 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M1.6",
+      "milestone": "M1a",
+      "date": "2026-12-25",
+      "who": "agent",
+      "delegated": true
+    },
+    {
+      "id": "M1.52",
+      "milestone": "M1a",
+      "date": "2026-12-25",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M1.39",
       "milestone": "M1a",
@@ -291,20 +305,6 @@ window.SORTES_STATUS = {
       "date": "2026-12-25",
       "who": "agent",
       "delegated": false
-    },
-    {
-      "id": "M1.11",
-      "milestone": "M1a",
-      "date": "2026-12-24",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.46",
-      "milestone": "M1a",
-      "date": "2026-12-24",
-      "who": "agent",
-      "delegated": false
     }
   ],
   "activity": [
@@ -370,7 +370,7 @@ window.SORTES_STATUS = {
     },
     {
       "date": "2026-12-25",
-      "count": 10
+      "count": 12
     }
   ]
 };
