@@ -112,7 +112,8 @@ button { font: inherit; cursor: pointer; }
 .fx-confetti { position: fixed; inset: 0; pointer-events: none; z-index: 9999; overflow: hidden; }
 .fx-confetti i { position: absolute; top: -20px; width: 10px; height: 14px; animation-name: confetti-fall; animation-timing-function: linear; animation-fill-mode: forwards; }
 @keyframes confetti-fall { to { transform: translate(var(--drift), 110vh) rotate(var(--spin)); } }
-.fx-shake { animation: shake .6s; }
+/* Not the body itself: a moving body would drag fixed elements out of the window. */
+.fx-shake > :is(.sky, main, footer) { animation: shake .6s; }
 @keyframes shake {
   10%, 90% { transform: translate(-2px, 1px) rotate(-.5deg); }
   20%, 80% { transform: translate(4px, -2px) rotate(.5deg); }

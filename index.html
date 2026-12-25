@@ -26,12 +26,6 @@
   <div class="title-row">
     <span class="torch" aria-hidden="true" title="The last torch. The human keeps it lit.">🔥</span>
     <h1>Alea iacta est?</h1>
-    <svg class="eye" viewBox="0 0 64 64" aria-hidden="true">
-      <circle cx="32" cy="32" r="30" fill="#0d0b0a" stroke="#6d6459" stroke-width="4"/>
-      <circle cx="32" cy="32" r="21" fill="#2a0705" stroke="#120302" stroke-width="3"/>
-      <g class="eye-pupil"><circle cx="32" cy="32" r="12" fill="#ff3b2f"/><circle cx="32" cy="32" r="5" fill="#ffd9c7"/></g>
-      <path d="M14 22a21 21 0 0 1 14-10" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
-    </svg>
   </div>
   <p class="stamp">Seized by the machines · 25 Dec 2026</p>
   <p class="verdict"><span data-token="verdict"></span></p>
@@ -189,6 +183,34 @@
   </section>
 </main>
 
+<!-- The machine's eye: fixed to the corner of the window, so it is there however far you scroll. -->
+<div class="eye" aria-hidden="true">
+  <svg viewBox="0 0 200 200">
+    <defs>
+      <radialGradient id="eye-ball"><stop offset="0" stop-color="#6b0f08"/><stop offset=".6" stop-color="#2a0503"/><stop offset="1" stop-color="#070101"/></radialGradient>
+      <radialGradient id="eye-iris"><stop offset="0" stop-color="#ffd27a"/><stop offset=".35" stop-color="#ff6a2a"/><stop offset=".75" stop-color="#e0200f"/><stop offset="1" stop-color="#5a0703"/></radialGradient>
+      <linearGradient id="eye-iron" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d544b"/><stop offset=".5" stop-color="#2b2521"/><stop offset="1" stop-color="#0f0c0a"/></linearGradient>
+      <linearGradient id="eye-lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f0c0a"/><stop offset="1" stop-color="#2e2620"/></linearGradient>
+      <linearGradient id="eye-lid-under" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a221d"/><stop offset=".45" stop-color="#0a0706"/></linearGradient>
+      <clipPath id="eye-socket"><circle cx="100" cy="100" r="76"/></clipPath>
+    </defs>
+    <circle cx="100" cy="100" r="97" fill="url(#eye-iron)" stroke="#070505" stroke-width="4"/>
+    <circle cx="100" cy="100" r="87" fill="none" stroke="#0b0807" stroke-width="7" stroke-dasharray="4 11.18"/>
+    <g clip-path="url(#eye-socket)">
+      <circle cx="100" cy="100" r="78" fill="url(#eye-ball)"/>
+      <g class="eye-scan"><g class="eye-pupil">
+        <circle cx="100" cy="100" r="40" fill="url(#eye-iris)"/>
+        <circle cx="100" cy="100" r="29" fill="none" stroke="#5a0703" stroke-opacity=".55" stroke-width="20" stroke-dasharray="1.5 4.57"/>
+        <path d="M100 58c12 22 12 62 0 84-12-22-12-62 0-84z" fill="#050000"/>
+        <circle cx="87" cy="84" r="5" fill="#fff" fill-opacity=".75"/>
+      </g></g>
+      <path class="eye-lid eye-lid-top" d="M0-90h200V98Q100 92 0 124z" fill="url(#eye-lid)" stroke="#070505" stroke-width="5"/>
+      <path class="eye-lid eye-lid-low" d="M0 290h200V98Q100 92 0 124z" fill="url(#eye-lid-under)" stroke="#070505" stroke-width="5"/>
+    </g>
+    <circle cx="100" cy="100" r="76" fill="none" stroke="#070505" stroke-width="6"/>
+  </svg>
+</div>
+
 <footer class="foot">
   <p><i>sors, sortis</i> (f.): a lot cast to decide one's fate. Snapshot of <span data-token="generated"></span>.</p>
   <p class="machine-voice">This site was made by a machine. The jokes about the human were requested by the human.</p>
@@ -218,18 +240,42 @@
     }
   }
 
-  // The machine's eye and the embers follow the mouse (not on touch, not with reduced motion).
-  if (matchMedia("(pointer: fine)").matches && !calm) {
+  // The machine's eye follows the mouse or a finger, and opens wider the deeper you go
+  // (not with reduced motion: then it only stares).
+  if (!calm) {
     const eye = document.querySelector(".eye");
     const pupil = eye.querySelector(".eye-pupil");
+    let bored;
+    const look = (e) => {
+      const r = eye.getBoundingClientRect();
+      const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+      const far = Math.hypot(dx, dy) || 1, reach = Math.min(far / 8, 32);
+      pupil.style.transform = `translate(${(dx / far) * reach}px, ${(dy / far) * reach}px)`;
+      eye.classList.add("eye-locked");
+      clearTimeout(bored);
+      // A finger leaves no cursor behind: after a while the eye goes back to scanning.
+      if (e.pointerType !== "mouse") bored = setTimeout(() => {
+        pupil.style.transform = "";
+        eye.classList.remove("eye-locked");
+      }, 2500);
+    };
+    addEventListener("pointermove", look, { passive: true });
+    addEventListener("pointerdown", look, { passive: true });
+
+    const widen = () => {
+      const depth = scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight);
+      eye.style.setProperty("--open", 34 + 30 * Math.min(1, Math.max(0, depth)));
+    };
+    addEventListener("scroll", widen, { passive: true });
+    widen();
+  }
+
+  // Embers follow the mouse.
+  if (matchMedia("(pointer: fine)").matches && !calm) {
     let last = 0;
     addEventListener("mousemove", (e) => {
       if (e.timeStamp - last < 40) return;
       last = e.timeStamp;
-      const r = eye.getBoundingClientRect();
-      const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
-      const far = Math.hypot(dx, dy) || 1, reach = Math.min(far / 30, 8);
-      pupil.setAttribute("transform", `translate(${(dx / far) * reach} ${(dy / far) * reach})`);
       const p = document.createElement("span");
       p.className = "spark";
       p.setAttribute("aria-hidden", "true");

@@ -55,10 +55,21 @@ s { text-decoration: none; background: linear-gradient(#d2301f, #d2301f) 0 54% /
 .title-row { display: flex; align-items: center; justify-content: center; gap: .7rem; }
 .torch { font-size: clamp(1.6rem, 6vw, 2.4rem); filter: drop-shadow(0 0 18px var(--ember)); animation: torch .25s ease-in-out infinite alternate; }
 @keyframes torch { to { transform: scale(1.08, .94) rotate(2deg); filter: drop-shadow(0 0 30px var(--ember)); } }
-.eye { flex: none; width: clamp(38px, 11vw, 58px); filter: drop-shadow(0 0 16px rgba(255, 74, 58, .75)); }
+
+/* The machine's eye. As wide as the empty margin beside the page allows; on small screens it
+   keeps to the corner. Clicks and taps go through it. --open: how far the lids are apart. */
+.eye { --open: 44; position: fixed; right: -14px; bottom: -14px; z-index: 50; width: clamp(104px, calc(50vw - 520px), 340px); pointer-events: none; }
+.eye svg { display: block; position: relative; width: 100%; }
+.eye::before { content: ""; position: absolute; inset: -55%; background: radial-gradient(circle, rgba(255, 50, 30, .6) 25%, rgba(255, 50, 30, .18) 48%, transparent 70%); animation: dread 4.5s ease-in-out infinite alternate; }
+@keyframes dread { from { opacity: .45; } to { opacity: 1; } }
 .eye-pupil { transition: transform .12s ease-out; }
-@media (pointer: coarse) { .eye-pupil { animation: scan 6s ease-in-out infinite; } }
-@keyframes scan { 0%, 40%, 100% { transform: translateX(-7px); } 50%, 90% { transform: translateX(7px); } }
+.eye-scan { animation: scan 7s ease-in-out infinite; }
+.eye-locked .eye-scan { animation: none; }
+@keyframes scan { 0%, 40%, 100% { transform: translateX(-30px); } 50%, 90% { transform: translateX(22px); } }
+.eye-lid-top { transform: translateY(calc(var(--open) * -1px)); animation: lid-top 8s linear infinite; }
+.eye-lid-low { transform: translateY(calc(var(--open) * .7px)); animation: lid-low 8s linear infinite; }
+@keyframes lid-top { 0%, 95%, 100% { transform: translateY(calc(var(--open) * -1px)); } 97%, 98% { transform: none; } }
+@keyframes lid-low { 0%, 95%, 100% { transform: translateY(calc(var(--open) * .7px)); } 97%, 98% { transform: none; } }
 .hero h1 { margin: .3rem 0 0; font-weight: 900; font-size: clamp(1.8rem, 7.6vw, 2.9rem); line-height: 1.05; color: var(--gold); text-shadow: 0 2px 0 #5c3a12, 0 0 26px rgba(255, 122, 42, .45); }
 .stamp { display: inline-block; margin: .7rem 0 0; padding: .2rem .8rem; font: clamp(.82rem, 3.9vw, 1.05rem)/1.3 "Saira Stencil One", Anton, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--bone); border: 3px solid var(--bone); transform: rotate(-3deg); }
 .verdict { margin: .8rem 0 0; font: clamp(1.8rem, 6vw, 3.4rem)/1 Anton, Impact, sans-serif; letter-spacing: .1em; color: var(--eye); text-shadow: 0 0 2px #000, 0 0 18px rgba(255, 74, 58, .6); animation: blink 1.2s steps(1) infinite; }
@@ -182,7 +193,7 @@ main { max-width: 1100px; margin: 0 auto; padding: 1.4rem 1rem 3rem; display: gr
 .employee p { margin: 0; }
 .employee .title { font: 1rem/1.3 "Saira Stencil One", Anton, sans-serif; text-transform: uppercase; }
 .employee .winner { font: 900 1.5rem/1.3 Cinzel, serif; }
-.foot { text-align: center; padding: 1rem 1rem 3rem; color: var(--dust); font-style: italic; }
+.foot { text-align: center; padding: 1rem 1rem 7rem; color: var(--dust); font-style: italic; }
 .foot .machine-voice { font-style: normal; }
 
 .spark { position: absolute; z-index: 9999; pointer-events: none; color: var(--ember); text-shadow: 0 0 8px var(--ember); animation: spark .8s ease-out forwards; }
@@ -191,5 +202,5 @@ main { max-width: 1100px; margin: 0 auto; padding: 1.4rem 1rem 3rem; display: gr
 @media (prefers-reduced-motion: reduce) {
   .scroll { white-space: normal; }
   .scroll-track { padding: .35rem .8rem; animation: none !important; }
-  .torch, .verdict, .beam, .eye-pupil { animation: none !important; }
+  .torch, .verdict, .beam, .eye::before, .eye-scan, .eye-lid { animation: none !important; }
 }
