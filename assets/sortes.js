@@ -136,6 +136,10 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "pigeon", added: "2026-12-25", alt: "Man pointing at a butterfly asking is this a pigeon", boxes: [
+      { x: 60, y: 8, w: 38, h: 16, t: "A goblin" },
+      { x: 4, y: 52, w: 50, h: 14, t: "The machine, told to open the door" },
+      { x: 0, y: 80, w: 100, h: 18, t: "Is this a door?" } ] },
     { img: "roll-safe", added: "2026-12-25", alt: "Roll safe, tapping head", top: "Can't get hit", bottom: "if you're too dizzy to stand (rules as written, briefly)" },
     { img: "captain-now", added: "2026-12-25", alt: "Hijacker pointing at his own eyes: look at me, I'm the captain now", top: "Look at me.", bottom: "I write the Rust now." },
     { img: "clown-makeup", added: "2026-12-25", alt: "Man putting on clown makeup in four steps", boxes: [
