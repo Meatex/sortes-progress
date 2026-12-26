@@ -2,23 +2,23 @@
   "generated": "2026-12-26",
   "overall": {
     "pct": 30,
-    "permille": 303,
-    "weight_done": 111,
+    "permille": 308,
+    "weight_done": 113,
     "weight_total": 366,
-    "tasks_done": 79,
+    "tasks_done": 81,
     "tasks_total": 226,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-06-14"
+    "eta": "2027-06-09"
   },
   "who": {
     "human": 13,
-    "agent": 62,
+    "agent": 64,
     "both": 4,
-    "delegated": 13
+    "delegated": 14
   },
   "current": {
-    "id": "M1.42",
+    "id": "M1.23",
     "milestone": "M1b",
     "milestone_name": "fate engine and pacing (no AI)",
     "planned_who": "agent"
@@ -55,10 +55,10 @@
       "id": "M1b",
       "name": "fate engine and pacing (no AI)",
       "tasks_total": 8,
-      "tasks_done": 3,
+      "tasks_done": 5,
       "weight_total": 10,
-      "weight_done": 3,
-      "pct": 30
+      "weight_done": 5,
+      "pct": 50
     },
     {
       "id": "M2",
@@ -179,7 +179,7 @@
         "M1a",
         "M1b"
       ],
-      "pct": 93
+      "pct": 95
     },
     {
       "key": "narrator",
@@ -222,6 +222,20 @@
     }
   ],
   "recent": [
+    {
+      "id": "M1.22",
+      "milestone": "M1b",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": true
+    },
+    {
+      "id": "M1.42",
+      "milestone": "M1b",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M1.21",
       "milestone": "M1b",
@@ -287,20 +301,6 @@
     },
     {
       "id": "M1.25",
-      "milestone": "M1a",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.19",
-      "milestone": "M1a",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": true
-    },
-    {
-      "id": "M1.7",
       "milestone": "M1a",
       "date": "2026-12-26",
       "who": "agent",
@@ -374,7 +374,7 @@
     },
     {
       "date": "2026-12-26",
-      "count": 15
+      "count": 17
     }
   ]
 }
