@@ -136,7 +136,7 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
-    { img: "waiting-skeleton", added: "2026-12-26", alt: "Skeleton waiting on a bench", top: "The rat, waiting for a human GM", bottom: "to say it may fight back" },
+    { img: "waiting-skeleton", added: "2026-12-26", alt: "Skeleton waiting on a bench", top: "Rat awaits human GM", bottom: "to say it may fight back" },
     { img: "change-my-mind", added: "2026-12-26", alt: "Man at a table with a change my mind sign", boxes: [
       { x: 44, y: 54, w: 44, h: 20, s: "plain small", t: "The AI game is finally playable. It contains no AI." } ] },
     { img: "monkey-puppet", added: "2026-12-26", alt: "Monkey puppet looking away awkwardly", boxes: [
