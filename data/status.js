@@ -2,26 +2,26 @@ window.SORTES_STATUS = {
   "generated": "2026-12-26",
   "overall": {
     "pct": 28,
-    "permille": 282,
-    "weight_done": 101,
+    "permille": 285,
+    "weight_done": 102,
     "weight_total": 357,
-    "tasks_done": 73,
+    "tasks_done": 74,
     "tasks_total": 223,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-07-01"
+    "eta": "2027-06-29"
   },
   "who": {
     "human": 13,
-    "agent": 56,
+    "agent": 57,
     "both": 4,
     "delegated": 11
   },
   "current": {
-    "id": "M1a.fix-2",
-    "milestone": "M1a",
-    "milestone_name": "engine core and toy ruleset, playable loop (no AI)",
-    "planned_who": "agent"
+    "id": "M1.18",
+    "milestone": "M1b",
+    "milestone_name": "fate engine and pacing (no AI)",
+    "planned_who": "human"
   },
   "milestones": [
     {
@@ -46,10 +46,10 @@ window.SORTES_STATUS = {
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
       "tasks_total": 50,
-      "tasks_done": 49,
+      "tasks_done": 50,
       "weight_total": 78,
-      "weight_done": 77,
-      "pct": 98
+      "weight_done": 78,
+      "pct": 100
     },
     {
       "id": "M1b",
@@ -179,7 +179,7 @@ window.SORTES_STATUS = {
         "M1a",
         "M1b"
       ],
-      "pct": 89
+      "pct": 90
     },
     {
       "key": "narrator",
@@ -222,6 +222,13 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M1a.fix-2",
+      "milestone": "M1a",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M1a.fix-1",
       "milestone": "M1a",
@@ -298,13 +305,6 @@ window.SORTES_STATUS = {
       "date": "2026-12-25",
       "who": "agent",
       "delegated": true
-    },
-    {
-      "id": "M1.36",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": false
     }
   ],
   "activity": [
@@ -374,7 +374,7 @@ window.SORTES_STATUS = {
     },
     {
       "date": "2026-12-26",
-      "count": 9
+      "count": 10
     }
   ]
 };
