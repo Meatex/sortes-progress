@@ -1,24 +1,24 @@
 {
   "generated": "2026-12-26",
   "overall": {
-    "pct": 27,
-    "permille": 274,
-    "weight_done": 97,
-    "weight_total": 353,
-    "tasks_done": 71,
-    "tasks_total": 221,
+    "pct": 28,
+    "permille": 282,
+    "weight_done": 101,
+    "weight_total": 357,
+    "tasks_done": 73,
+    "tasks_total": 223,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-07-09"
+    "eta": "2027-07-01"
   },
   "who": {
     "human": 13,
-    "agent": 54,
+    "agent": 56,
     "both": 4,
     "delegated": 11
   },
   "current": {
-    "id": "M1.26",
+    "id": "M1a.fix-2",
     "milestone": "M1a",
     "milestone_name": "engine core and toy ruleset, playable loop (no AI)",
     "planned_who": "agent"
@@ -45,10 +45,10 @@
     {
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
-      "tasks_total": 48,
-      "tasks_done": 47,
-      "weight_total": 74,
-      "weight_done": 73,
+      "tasks_total": 50,
+      "tasks_done": 49,
+      "weight_total": 78,
+      "weight_done": 77,
       "pct": 98
     },
     {
@@ -179,7 +179,7 @@
         "M1a",
         "M1b"
       ],
-      "pct": 88
+      "pct": 89
     },
     {
       "key": "narrator",
@@ -222,6 +222,20 @@
     }
   ],
   "recent": [
+    {
+      "id": "M1a.fix-1",
+      "milestone": "M1a",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M1.26",
+      "milestone": "M1a",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M1.53",
       "milestone": "M1a",
@@ -287,20 +301,6 @@
     },
     {
       "id": "M1.36",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.16",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.48",
       "milestone": "M1a",
       "date": "2026-12-25",
       "who": "agent",
@@ -374,7 +374,7 @@
     },
     {
       "date": "2026-12-26",
-      "count": 7
+      "count": 9
     }
   ]
 }
