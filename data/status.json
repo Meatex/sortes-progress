@@ -1,19 +1,19 @@
 {
   "generated": "2026-12-26",
   "overall": {
-    "pct": 28,
-    "permille": 285,
-    "weight_done": 102,
-    "weight_total": 357,
-    "tasks_done": 74,
-    "tasks_total": 223,
+    "pct": 29,
+    "permille": 295,
+    "weight_done": 108,
+    "weight_total": 366,
+    "tasks_done": 76,
+    "tasks_total": 226,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-06-29"
+    "eta": "2027-06-20"
   },
   "who": {
     "human": 13,
-    "agent": 57,
+    "agent": 59,
     "both": 4,
     "delegated": 11
   },
@@ -45,10 +45,10 @@
     {
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
-      "tasks_total": 50,
-      "tasks_done": 50,
-      "weight_total": 78,
-      "weight_done": 78,
+      "tasks_total": 52,
+      "tasks_done": 52,
+      "weight_total": 84,
+      "weight_done": 84,
       "pct": 100
     },
     {
@@ -72,9 +72,9 @@
     {
       "id": "M3",
       "name": "UI polish",
-      "tasks_total": 12,
+      "tasks_total": 11,
       "tasks_done": 0,
-      "weight_total": 18,
+      "weight_total": 17,
       "weight_done": 0,
       "pct": 0
     },
@@ -90,9 +90,9 @@
     {
       "id": "M5",
       "name": "D&D 5e SRD (phases A–B)",
-      "tasks_total": 12,
+      "tasks_total": 14,
       "tasks_done": 0,
-      "weight_total": 16,
+      "weight_total": 20,
       "weight_done": 0,
       "pct": 0
     },
@@ -223,6 +223,20 @@
   ],
   "recent": [
     {
+      "id": "M1a.fix-4",
+      "milestone": "M1a",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M1a.fix-3",
+      "milestone": "M1a",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
+    {
       "id": "M1a.fix-2",
       "milestone": "M1a",
       "date": "2026-12-26",
@@ -291,20 +305,6 @@
       "date": "2026-12-26",
       "who": "agent",
       "delegated": false
-    },
-    {
-      "id": "M1.45",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.24",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": true
     }
   ],
   "activity": [
@@ -374,7 +374,7 @@
     },
     {
       "date": "2026-12-26",
-      "count": 10
+      "count": 12
     }
   ]
 }
