@@ -2,23 +2,23 @@ window.SORTES_STATUS = {
   "generated": "2026-12-26",
   "overall": {
     "pct": 29,
-    "permille": 295,
-    "weight_done": 108,
+    "permille": 297,
+    "weight_done": 109,
     "weight_total": 366,
-    "tasks_done": 76,
+    "tasks_done": 77,
     "tasks_total": 226,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-06-20"
+    "eta": "2027-06-18"
   },
   "who": {
     "human": 13,
-    "agent": 59,
+    "agent": 60,
     "both": 4,
     "delegated": 11
   },
   "current": {
-    "id": "M1.18",
+    "id": "M1.21",
     "milestone": "M1b",
     "milestone_name": "fate engine and pacing (no AI)",
     "planned_who": "human"
@@ -55,10 +55,10 @@ window.SORTES_STATUS = {
       "id": "M1b",
       "name": "fate engine and pacing (no AI)",
       "tasks_total": 8,
-      "tasks_done": 0,
+      "tasks_done": 1,
       "weight_total": 10,
-      "weight_done": 0,
-      "pct": 0
+      "weight_done": 1,
+      "pct": 10
     },
     {
       "id": "M2",
@@ -179,7 +179,7 @@ window.SORTES_STATUS = {
         "M1a",
         "M1b"
       ],
-      "pct": 90
+      "pct": 91
     },
     {
       "key": "narrator",
@@ -222,6 +222,13 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M1.20",
+      "milestone": "M1b",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M1a.fix-4",
       "milestone": "M1a",
@@ -298,13 +305,6 @@ window.SORTES_STATUS = {
       "date": "2026-12-26",
       "who": "agent",
       "delegated": true
-    },
-    {
-      "id": "M1.37",
-      "milestone": "M1a",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": false
     }
   ],
   "activity": [
@@ -374,7 +374,7 @@ window.SORTES_STATUS = {
     },
     {
       "date": "2026-12-26",
-      "count": 12
+      "count": 13
     }
   ]
 };
