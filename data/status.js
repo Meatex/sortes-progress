@@ -1,26 +1,26 @@
 window.SORTES_STATUS = {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "overall": {
-    "pct": 30,
-    "permille": 308,
-    "weight_done": 113,
-    "weight_total": 366,
-    "tasks_done": 81,
-    "tasks_total": 226,
+    "pct": 32,
+    "permille": 326,
+    "weight_done": 120,
+    "weight_total": 368,
+    "tasks_done": 86,
+    "tasks_total": 228,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-06-09"
+    "eta": "2027-05-31"
   },
   "who": {
     "human": 13,
-    "agent": 64,
+    "agent": 69,
     "both": 4,
     "delegated": 14
   },
   "current": {
-    "id": "M1.23",
-    "milestone": "M1b",
-    "milestone_name": "fate engine and pacing (no AI)",
+    "id": "M2.1",
+    "milestone": "M2",
+    "milestone_name": "AI narrator, memory, debug core",
     "planned_who": "agent"
   },
   "milestones": [
@@ -54,11 +54,11 @@ window.SORTES_STATUS = {
     {
       "id": "M1b",
       "name": "fate engine and pacing (no AI)",
-      "tasks_total": 8,
-      "tasks_done": 5,
-      "weight_total": 10,
-      "weight_done": 5,
-      "pct": 50
+      "tasks_total": 10,
+      "tasks_done": 10,
+      "weight_total": 12,
+      "weight_done": 12,
+      "pct": 100
     },
     {
       "id": "M2",
@@ -179,7 +179,7 @@ window.SORTES_STATUS = {
         "M1a",
         "M1b"
       ],
-      "pct": 95
+      "pct": 100
     },
     {
       "key": "narrator",
@@ -222,6 +222,41 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M1b.fix-2",
+      "milestone": "M1b",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M1b.fix-1",
+      "milestone": "M1b",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M1.28",
+      "milestone": "M1b",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M1.27",
+      "milestone": "M1b",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M1.23",
+      "milestone": "M1b",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M1.22",
       "milestone": "M1b",
@@ -266,41 +301,6 @@ window.SORTES_STATUS = {
     },
     {
       "id": "M1a.fix-3",
-      "milestone": "M1a",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1a.fix-2",
-      "milestone": "M1a",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1a.fix-1",
-      "milestone": "M1a",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.26",
-      "milestone": "M1a",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.53",
-      "milestone": "M1a",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.25",
       "milestone": "M1a",
       "date": "2026-12-26",
       "who": "agent",
@@ -375,6 +375,10 @@ window.SORTES_STATUS = {
     {
       "date": "2026-12-26",
       "count": 17
+    },
+    {
+      "date": "2026-12-27",
+      "count": 5
     }
   ]
 };
