@@ -1,24 +1,24 @@
 window.SORTES_STATUS = {
   "generated": "2026-12-27",
   "overall": {
-    "pct": 32,
-    "permille": 326,
-    "weight_done": 120,
-    "weight_total": 368,
-    "tasks_done": 86,
-    "tasks_total": 228,
+    "pct": 34,
+    "permille": 341,
+    "weight_done": 127,
+    "weight_total": 372,
+    "tasks_done": 91,
+    "tasks_total": 230,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-05-31"
+    "eta": "2027-05-20"
   },
   "who": {
     "human": 13,
-    "agent": 69,
+    "agent": 74,
     "both": 4,
-    "delegated": 14
+    "delegated": 18
   },
   "current": {
-    "id": "M2.1",
+    "id": "M2.2",
     "milestone": "M2",
     "milestone_name": "AI narrator, memory, debug core",
     "planned_who": "agent"
@@ -63,11 +63,11 @@ window.SORTES_STATUS = {
     {
       "id": "M2",
       "name": "AI narrator, memory, debug core",
-      "tasks_total": 31,
-      "tasks_done": 0,
-      "weight_total": 55,
-      "weight_done": 0,
-      "pct": 0
+      "tasks_total": 32,
+      "tasks_done": 5,
+      "weight_total": 56,
+      "weight_done": 7,
+      "pct": 12
     },
     {
       "id": "M3",
@@ -99,9 +99,9 @@ window.SORTES_STATUS = {
     {
       "id": "M6",
       "name": "campaign story, companions, adventure packs",
-      "tasks_total": 11,
+      "tasks_total": 12,
       "tasks_done": 0,
-      "weight_total": 17,
+      "weight_total": 20,
       "weight_done": 0,
       "pct": 0
     },
@@ -188,7 +188,7 @@ window.SORTES_STATUS = {
       "milestones": [
         "M2"
       ],
-      "pct": 0
+      "pct": 12
     },
     {
       "key": "solo",
@@ -222,6 +222,41 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M2.7",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": true
+    },
+    {
+      "id": "M2.6",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": true
+    },
+    {
+      "id": "M2.21",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": true
+    },
+    {
+      "id": "M2.4",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": true
+    },
+    {
+      "id": "M2.1",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M1b.fix-2",
       "milestone": "M1b",
@@ -267,41 +302,6 @@ window.SORTES_STATUS = {
     {
       "id": "M1.42",
       "milestone": "M1b",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.21",
-      "milestone": "M1b",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": true
-    },
-    {
-      "id": "M1.20",
-      "milestone": "M1b",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.18",
-      "milestone": "M1b",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": true
-    },
-    {
-      "id": "M1a.fix-4",
-      "milestone": "M1a",
-      "date": "2026-12-26",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1a.fix-3",
-      "milestone": "M1a",
       "date": "2026-12-26",
       "who": "agent",
       "delegated": false
@@ -378,7 +378,7 @@ window.SORTES_STATUS = {
     },
     {
       "date": "2026-12-27",
-      "count": 5
+      "count": 10
     }
   ]
 };
