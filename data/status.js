@@ -1,24 +1,24 @@
 window.SORTES_STATUS = {
   "generated": "2026-12-26",
   "overall": {
-    "pct": 26,
-    "permille": 266,
-    "weight_done": 94,
+    "pct": 27,
+    "permille": 274,
+    "weight_done": 97,
     "weight_total": 353,
-    "tasks_done": 70,
+    "tasks_done": 71,
     "tasks_total": 221,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-07-17"
+    "eta": "2027-07-09"
   },
   "who": {
     "human": 13,
-    "agent": 53,
+    "agent": 54,
     "both": 4,
     "delegated": 11
   },
   "current": {
-    "id": "M1.53",
+    "id": "M1.26",
     "milestone": "M1a",
     "milestone_name": "engine core and toy ruleset, playable loop (no AI)",
     "planned_who": "agent"
@@ -46,10 +46,10 @@ window.SORTES_STATUS = {
       "id": "M1a",
       "name": "engine core and toy ruleset, playable loop (no AI)",
       "tasks_total": 48,
-      "tasks_done": 46,
+      "tasks_done": 47,
       "weight_total": 74,
-      "weight_done": 70,
-      "pct": 94
+      "weight_done": 73,
+      "pct": 98
     },
     {
       "id": "M1b",
@@ -179,7 +179,7 @@ window.SORTES_STATUS = {
         "M1a",
         "M1b"
       ],
-      "pct": 85
+      "pct": 88
     },
     {
       "key": "narrator",
@@ -222,6 +222,13 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M1.53",
+      "milestone": "M1a",
+      "date": "2026-12-26",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M1.25",
       "milestone": "M1a",
@@ -298,13 +305,6 @@ window.SORTES_STATUS = {
       "date": "2026-12-25",
       "who": "agent",
       "delegated": false
-    },
-    {
-      "id": "M1.17",
-      "milestone": "M1a",
-      "date": "2026-12-25",
-      "who": "agent",
-      "delegated": true
     }
   ],
   "activity": [
@@ -374,7 +374,7 @@ window.SORTES_STATUS = {
     },
     {
       "date": "2026-12-26",
-      "count": 6
+      "count": 7
     }
   ]
 };
