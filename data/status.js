@@ -1,24 +1,24 @@
 window.SORTES_STATUS = {
   "generated": "2026-12-27",
   "overall": {
-    "pct": 40,
-    "permille": 406,
-    "weight_done": 152,
-    "weight_total": 374,
-    "tasks_done": 104,
-    "tasks_total": 232,
+    "pct": 41,
+    "permille": 411,
+    "weight_done": 155,
+    "weight_total": 377,
+    "tasks_done": 105,
+    "tasks_total": 233,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-04-15"
+    "eta": "2027-04-13"
   },
   "who": {
     "human": 13,
-    "agent": 87,
+    "agent": 88,
     "both": 4,
     "delegated": 19
   },
   "current": {
-    "id": "M2.29",
+    "id": "M2.27",
     "milestone": "M2",
     "milestone_name": "AI narrator, memory, debug core",
     "planned_who": "agent"
@@ -63,11 +63,11 @@ window.SORTES_STATUS = {
     {
       "id": "M2",
       "name": "AI narrator, memory, debug core",
-      "tasks_total": 32,
-      "tasks_done": 18,
-      "weight_total": 56,
-      "weight_done": 32,
-      "pct": 57
+      "tasks_total": 33,
+      "tasks_done": 19,
+      "weight_total": 59,
+      "weight_done": 35,
+      "pct": 59
     },
     {
       "id": "M3",
@@ -188,7 +188,7 @@ window.SORTES_STATUS = {
       "milestones": [
         "M2"
       ],
-      "pct": 57
+      "pct": 59
     },
     {
       "key": "solo",
@@ -222,6 +222,13 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M2.29",
+      "milestone": "M2",
+      "date": "2026-12-28",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M2.17",
       "milestone": "M2",
@@ -294,13 +301,6 @@ window.SORTES_STATUS = {
     },
     {
       "id": "M2.7",
-      "milestone": "M2",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": true
-    },
-    {
-      "id": "M2.6",
       "milestone": "M2",
       "date": "2026-12-27",
       "who": "agent",
@@ -379,6 +379,10 @@ window.SORTES_STATUS = {
     {
       "date": "2026-12-27",
       "count": 23
+    },
+    {
+      "date": "2026-12-28",
+      "count": 1
     }
   ]
 };
