@@ -136,6 +136,7 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "surprised-pikachu", added: "2026-12-27", alt: "Surprised Pikachu", top: "Kicks a sack of grain at a rat", bottom: "AI: \"You stab it.\"" },
     { img: "fry", added: "2026-12-27", alt: "Fry squinting with suspicion", top: "Not sure if prison cell", bottom: "or a pub with a 50% chance of a back door" },
     { img: "one-does-not-simply", added: "2026-12-27", alt: "Boromir explaining that one does not simply do it", top: "One does not simply", bottom: "kick a barrel the oracle says isn't there" },
     { img: "waiting-skeleton", added: "2026-12-26", alt: "Skeleton waiting on a bench", top: "Rat awaits human GM", bottom: "to say it may fight back" },
