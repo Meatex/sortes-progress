@@ -223,13 +223,6 @@ window.SORTES_STATUS = {
   ],
   "recent": [
     {
-      "id": "M2.29",
-      "milestone": "M2",
-      "date": "2026-12-28",
-      "who": "agent",
-      "delegated": false
-    },
-    {
       "id": "M2.17",
       "milestone": "M2",
       "date": "2026-12-27",
@@ -252,6 +245,13 @@ window.SORTES_STATUS = {
     },
     {
       "id": "M2.11",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M2.29",
       "milestone": "M2",
       "date": "2026-12-27",
       "who": "agent",
@@ -378,11 +378,7 @@ window.SORTES_STATUS = {
     },
     {
       "date": "2026-12-27",
-      "count": 23
-    },
-    {
-      "date": "2026-12-28",
-      "count": 1
+      "count": 24
     }
   ]
 };
