@@ -1,24 +1,24 @@
 {
   "generated": "2026-12-27",
   "overall": {
-    "pct": 36,
-    "permille": 367,
-    "weight_done": 137,
+    "pct": 39,
+    "permille": 394,
+    "weight_done": 147,
     "weight_total": 373,
-    "tasks_done": 95,
+    "tasks_done": 101,
     "tasks_total": 231,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-05-05"
+    "eta": "2027-04-21"
   },
   "who": {
     "human": 13,
-    "agent": 78,
+    "agent": 84,
     "both": 4,
-    "delegated": 18
+    "delegated": 19
   },
   "current": {
-    "id": "M2.9",
+    "id": "M2.24",
     "milestone": "M2",
     "milestone_name": "AI narrator, memory, debug core",
     "planned_who": "agent"
@@ -64,10 +64,10 @@
       "id": "M2",
       "name": "AI narrator, memory, debug core",
       "tasks_total": 31,
-      "tasks_done": 9,
+      "tasks_done": 15,
       "weight_total": 55,
-      "weight_done": 17,
-      "pct": 30
+      "weight_done": 27,
+      "pct": 49
     },
     {
       "id": "M3",
@@ -188,7 +188,7 @@
       "milestones": [
         "M2"
       ],
-      "pct": 30
+      "pct": 49
     },
     {
       "key": "solo",
@@ -222,6 +222,48 @@
     }
   ],
   "recent": [
+    {
+      "id": "M2.17",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": true
+    },
+    {
+      "id": "M2.14",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M2.13",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M2.23",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M2.28b",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
+    {
+      "id": "M2.10",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M2.8",
       "milestone": "M2",
@@ -263,48 +305,6 @@
       "date": "2026-12-27",
       "who": "agent",
       "delegated": true
-    },
-    {
-      "id": "M2.3",
-      "milestone": "M2",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M2.22",
-      "milestone": "M2",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M2.1",
-      "milestone": "M2",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1b.fix-2",
-      "milestone": "M1b",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1b.fix-1",
-      "milestone": "M1b",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.28",
-      "milestone": "M1b",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": false
     }
   ],
   "activity": [
@@ -378,7 +378,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 14
+      "count": 20
     }
   ]
 }
