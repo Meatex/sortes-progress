@@ -2,23 +2,23 @@ window.SORTES_STATUS = {
   "generated": "2026-12-27",
   "overall": {
     "pct": 36,
-    "permille": 364,
-    "weight_done": 136,
+    "permille": 367,
+    "weight_done": 137,
     "weight_total": 373,
-    "tasks_done": 94,
+    "tasks_done": 95,
     "tasks_total": 231,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-05-06"
+    "eta": "2027-05-05"
   },
   "who": {
     "human": 13,
-    "agent": 77,
+    "agent": 78,
     "both": 4,
     "delegated": 18
   },
   "current": {
-    "id": "M2.8",
+    "id": "M2.9",
     "milestone": "M2",
     "milestone_name": "AI narrator, memory, debug core",
     "planned_who": "agent"
@@ -64,10 +64,10 @@ window.SORTES_STATUS = {
       "id": "M2",
       "name": "AI narrator, memory, debug core",
       "tasks_total": 31,
-      "tasks_done": 8,
+      "tasks_done": 9,
       "weight_total": 55,
-      "weight_done": 16,
-      "pct": 29
+      "weight_done": 17,
+      "pct": 30
     },
     {
       "id": "M3",
@@ -188,7 +188,7 @@ window.SORTES_STATUS = {
       "milestones": [
         "M2"
       ],
-      "pct": 29
+      "pct": 30
     },
     {
       "key": "solo",
@@ -222,6 +222,13 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M2.8",
+      "milestone": "M2",
+      "date": "2026-12-27",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M2.7",
       "milestone": "M2",
@@ -294,13 +301,6 @@ window.SORTES_STATUS = {
     },
     {
       "id": "M1.28",
-      "milestone": "M1b",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M1.27",
       "milestone": "M1b",
       "date": "2026-12-27",
       "who": "agent",
@@ -378,7 +378,7 @@ window.SORTES_STATUS = {
     },
     {
       "date": "2026-12-27",
-      "count": 13
+      "count": 14
     }
   ]
 };
