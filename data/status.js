@@ -1,24 +1,24 @@
 window.SORTES_STATUS = {
-  "generated": "2026-12-27",
+  "generated": "2026-12-30",
   "overall": {
-    "pct": 41,
-    "permille": 411,
-    "weight_done": 155,
-    "weight_total": 377,
-    "tasks_done": 105,
-    "tasks_total": 233,
+    "pct": 39,
+    "permille": 396,
+    "weight_done": 158,
+    "weight_total": 398,
+    "tasks_done": 106,
+    "tasks_total": 240,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-04-13"
+    "eta": "2027-04-27"
   },
   "who": {
     "human": 13,
-    "agent": 88,
+    "agent": 89,
     "both": 4,
     "delegated": 19
   },
   "current": {
-    "id": "M2.27",
+    "id": "M2.9",
     "milestone": "M2",
     "milestone_name": "AI narrator, memory, debug core",
     "planned_who": "agent"
@@ -63,11 +63,11 @@ window.SORTES_STATUS = {
     {
       "id": "M2",
       "name": "AI narrator, memory, debug core",
-      "tasks_total": 33,
-      "tasks_done": 19,
-      "weight_total": 59,
-      "weight_done": 35,
-      "pct": 59
+      "tasks_total": 34,
+      "tasks_done": 20,
+      "weight_total": 62,
+      "weight_done": 38,
+      "pct": 61
     },
     {
       "id": "M3",
@@ -75,6 +75,15 @@ window.SORTES_STATUS = {
       "tasks_total": 11,
       "tasks_done": 0,
       "weight_total": 17,
+      "weight_done": 0,
+      "pct": 0
+    },
+    {
+      "id": "M3a",
+      "name": "local asynchronous multiplayer",
+      "tasks_total": 6,
+      "tasks_done": 0,
+      "weight_total": 18,
       "weight_done": 0,
       "pct": 0
     },
@@ -188,7 +197,7 @@ window.SORTES_STATUS = {
       "milestones": [
         "M2"
       ],
-      "pct": 59
+      "pct": 61
     },
     {
       "key": "solo",
@@ -212,9 +221,10 @@ window.SORTES_STATUS = {
     },
     {
       "key": "multiplayer",
-      "name": "Multiplayer, Even Asynchronous",
+      "name": "Play Together, On Your Own Time",
       "blurb": "Any seat can be a human or an AI, GM included. Take your turn tonight; your friend takes theirs tomorrow.",
       "milestones": [
+        "M3a",
         "M10",
         "M11"
       ],
@@ -222,6 +232,13 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M2.31",
+      "milestone": "M2",
+      "date": "2026-12-30",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M2.17",
       "milestone": "M2",
@@ -298,13 +315,6 @@ window.SORTES_STATUS = {
       "date": "2026-12-27",
       "who": "agent",
       "delegated": false
-    },
-    {
-      "id": "M2.7",
-      "milestone": "M2",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": true
     }
   ],
   "activity": [
@@ -379,6 +389,10 @@ window.SORTES_STATUS = {
     {
       "date": "2026-12-27",
       "count": 24
+    },
+    {
+      "date": "2026-12-30",
+      "count": 1
     }
   ]
 };
