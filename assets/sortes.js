@@ -136,6 +136,10 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "panik", added: "2026-12-30", alt: "Panic, relief, then panic again as the rogue fails a Stealth check", boxes: [
+      { x: 3, y: 8, w: 43, h: 24, s: "plain", t: "Human: “No Anthropic API.”" },
+      { x: 3, y: 37, w: 43, h: 28, s: "plain", t: "Clawed the Rogue: “I sneak it in.”" },
+      { x: 3, y: 70, w: 43, h: 28, s: "plain", t: "Nat 1. The human casts Summon ChatGPT." } ] },
     { img: "waiting-skeleton", added: "2026-12-29", alt: "Skeleton waiting on a bench", top: "One bard goes AFK", bottom: "Every party on the other continent" },
     { img: "surprised-pikachu", added: "2026-12-27", alt: "Surprised Pikachu", top: "Kicks a sack of grain at a rat", bottom: "AI: \"You stab it.\"" },
     { img: "fry", added: "2026-12-27", alt: "Fry squinting with suspicion", top: "Not sure if prison cell", bottom: "or a pub with a 50% chance of a back door" },
