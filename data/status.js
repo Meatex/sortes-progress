@@ -1,15 +1,15 @@
 window.SORTES_STATUS = {
   "generated": "2026-12-30",
   "overall": {
-    "pct": 38,
-    "permille": 384,
+    "pct": 37,
+    "permille": 371,
     "weight_done": 158,
-    "weight_total": 411,
+    "weight_total": 425,
     "tasks_done": 106,
     "tasks_total": 245,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-05-03"
+    "eta": "2027-05-10"
   },
   "who": {
     "human": 13,
@@ -65,16 +65,16 @@ window.SORTES_STATUS = {
       "name": "AI narrator, memory, debug core",
       "tasks_total": 34,
       "tasks_done": 20,
-      "weight_total": 62,
+      "weight_total": 66,
       "weight_done": 38,
-      "pct": 61
+      "pct": 57
     },
     {
       "id": "M3",
       "name": "UI polish",
       "tasks_total": 16,
       "tasks_done": 0,
-      "weight_total": 30,
+      "weight_total": 34,
       "weight_done": 0,
       "pct": 0
     },
@@ -128,7 +128,7 @@ window.SORTES_STATUS = {
       "name": "management and AI rules authoring",
       "tasks_total": 13,
       "tasks_done": 0,
-      "weight_total": 27,
+      "weight_total": 31,
       "weight_done": 0,
       "pct": 0
     },
@@ -155,7 +155,7 @@ window.SORTES_STATUS = {
       "name": "multiplayer and long-delay play",
       "tasks_total": 23,
       "tasks_done": 0,
-      "weight_total": 45,
+      "weight_total": 47,
       "weight_done": 0,
       "pct": 0
     },
@@ -197,7 +197,7 @@ window.SORTES_STATUS = {
       "milestones": [
         "M2"
       ],
-      "pct": 61
+      "pct": 57
     },
     {
       "key": "solo",
