@@ -1,15 +1,15 @@
 window.SORTES_STATUS = {
   "generated": "2026-12-30",
   "overall": {
-    "pct": 39,
-    "permille": 396,
+    "pct": 38,
+    "permille": 384,
     "weight_done": 158,
-    "weight_total": 398,
+    "weight_total": 411,
     "tasks_done": 106,
-    "tasks_total": 240,
+    "tasks_total": 245,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-04-27"
+    "eta": "2027-05-03"
   },
   "who": {
     "human": 13,
@@ -72,9 +72,9 @@ window.SORTES_STATUS = {
     {
       "id": "M3",
       "name": "UI polish",
-      "tasks_total": 11,
+      "tasks_total": 16,
       "tasks_done": 0,
-      "weight_total": 17,
+      "weight_total": 30,
       "weight_done": 0,
       "pct": 0
     },
