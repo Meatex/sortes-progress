@@ -136,6 +136,11 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "gru", added: "2027-01-01", alt: "Gru presenting a plan that backfires", boxes: [
+      { x: 30, y: 8, w: 17, h: 36, s: "plain small", t: "Cellar describes the yard" },
+      { x: 79, y: 8, w: 17, h: 36, s: "plain small", t: "AI: “Quick fix!”" },
+      { x: 30, y: 58, w: 17, h: 36, s: "plain small", t: "Redesigns hiding. Nobody can hide yet." },
+      { x: 79, y: 58, w: 17, h: 36, s: "plain small", t: "Redesigns hiding. Nobody can hide yet." } ] },
     { img: "panik", added: "2026-12-30", alt: "Panic, relief, then panic again as the rogue fails a Stealth check", boxes: [
       { x: 3, y: 8, w: 43, h: 24, s: "plain", t: "Human: “No Anthropic API.”" },
       { x: 3, y: 37, w: 43, h: 28, s: "plain", t: "Clawed the Rogue: “I sneak it in.”" },
