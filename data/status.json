@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "overall": {
     "pct": 37,
     "permille": 371,
-    "weight_done": 158,
-    "weight_total": 425,
-    "tasks_done": 106,
-    "tasks_total": 245,
+    "weight_done": 159,
+    "weight_total": 428,
+    "tasks_done": 107,
+    "tasks_total": 246,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-05-10"
+    "eta": "2027-05-16"
   },
   "who": {
     "human": 13,
-    "agent": 89,
+    "agent": 90,
     "both": 4,
     "delegated": 19
   },
   "current": {
-    "id": "M2.9",
+    "id": "M2.fix-1",
     "milestone": "M2",
     "milestone_name": "AI narrator, memory, debug core",
     "planned_who": "agent"
@@ -63,11 +63,11 @@
     {
       "id": "M2",
       "name": "AI narrator, memory, debug core",
-      "tasks_total": 34,
-      "tasks_done": 20,
-      "weight_total": 66,
-      "weight_done": 38,
-      "pct": 57
+      "tasks_total": 35,
+      "tasks_done": 21,
+      "weight_total": 69,
+      "weight_done": 39,
+      "pct": 56
     },
     {
       "id": "M3",
@@ -197,7 +197,7 @@
       "milestones": [
         "M2"
       ],
-      "pct": 57
+      "pct": 56
     },
     {
       "key": "solo",
@@ -232,6 +232,13 @@
     }
   ],
   "recent": [
+    {
+      "id": "M2.9",
+      "milestone": "M2",
+      "date": "2027-01-01",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M2.31",
       "milestone": "M2",
@@ -304,13 +311,6 @@
     },
     {
       "id": "M2.10",
-      "milestone": "M2",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M2.8",
       "milestone": "M2",
       "date": "2026-12-27",
       "who": "agent",
@@ -392,6 +392,10 @@
     },
     {
       "date": "2026-12-30",
+      "count": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 1
     }
   ]
