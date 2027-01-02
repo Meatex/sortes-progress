@@ -1,24 +1,24 @@
 window.SORTES_STATUS = {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "overall": {
-    "pct": 36,
-    "permille": 365,
-    "weight_done": 160,
-    "weight_total": 438,
-    "tasks_done": 108,
-    "tasks_total": 250,
+    "pct": 34,
+    "permille": 342,
+    "weight_done": 163,
+    "weight_total": 476,
+    "tasks_done": 109,
+    "tasks_total": 264,
     "side_quests": 31,
     "started": "2026-10-13",
-    "eta": "2027-05-20"
+    "eta": "2027-06-06"
   },
   "who": {
     "human": 13,
-    "agent": 91,
+    "agent": 92,
     "both": 4,
     "delegated": 19
   },
   "current": {
-    "id": "M2.fix-2",
+    "id": "M2.28",
     "milestone": "M2",
     "milestone_name": "AI narrator, memory, debug core",
     "planned_who": "agent"
@@ -63,27 +63,27 @@ window.SORTES_STATUS = {
     {
       "id": "M2",
       "name": "AI narrator, memory, debug core",
-      "tasks_total": 38,
-      "tasks_done": 22,
-      "weight_total": 76,
-      "weight_done": 40,
-      "pct": 52
+      "tasks_total": 41,
+      "tasks_done": 23,
+      "weight_total": 83,
+      "weight_done": 43,
+      "pct": 51
     },
     {
       "id": "M3",
       "name": "UI polish",
-      "tasks_total": 16,
+      "tasks_total": 21,
       "tasks_done": 0,
-      "weight_total": 34,
+      "weight_total": 49,
       "weight_done": 0,
       "pct": 0
     },
     {
       "id": "M3a",
       "name": "local asynchronous multiplayer",
-      "tasks_total": 6,
+      "tasks_total": 7,
       "tasks_done": 0,
-      "weight_total": 18,
+      "weight_total": 21,
       "weight_done": 0,
       "pct": 0
     },
@@ -99,18 +99,18 @@ window.SORTES_STATUS = {
     {
       "id": "M5",
       "name": "D&D 5e SRD (phases A–B)",
-      "tasks_total": 15,
+      "tasks_total": 17,
       "tasks_done": 0,
-      "weight_total": 23,
+      "weight_total": 27,
       "weight_done": 0,
       "pct": 0
     },
     {
       "id": "M6",
       "name": "campaign story, companions, adventure packs",
-      "tasks_total": 12,
+      "tasks_total": 15,
       "tasks_done": 0,
-      "weight_total": 20,
+      "weight_total": 29,
       "weight_done": 0,
       "pct": 0
     },
@@ -197,7 +197,7 @@ window.SORTES_STATUS = {
       "milestones": [
         "M2"
       ],
-      "pct": 52
+      "pct": 51
     },
     {
       "key": "solo",
@@ -232,6 +232,13 @@ window.SORTES_STATUS = {
     }
   ],
   "recent": [
+    {
+      "id": "M2.fix-2",
+      "milestone": "M2",
+      "date": "2027-01-02",
+      "who": "agent",
+      "delegated": false
+    },
     {
       "id": "M2.9",
       "milestone": "M2",
@@ -304,13 +311,6 @@ window.SORTES_STATUS = {
     },
     {
       "id": "M2.23",
-      "milestone": "M2",
-      "date": "2026-12-27",
-      "who": "agent",
-      "delegated": false
-    },
-    {
-      "id": "M2.28b",
       "milestone": "M2",
       "date": "2026-12-27",
       "who": "agent",
@@ -397,6 +397,10 @@ window.SORTES_STATUS = {
     {
       "date": "2027-01-01",
       "count": 2
+    },
+    {
+      "date": "2027-01-02",
+      "count": 1
     }
   ]
 };

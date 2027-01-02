@@ -136,6 +136,10 @@
   // Memes added by the Done step's meme check carry `added: "YYYY-MM-DD"`: for FRESH_DAYS they show first, marked NEW.
   const FRESH_DAYS = 14;
   const MEMES = [
+    { img: "panik", added: "2027-01-02", alt: "Panic, relief, then panic again as a thrown friend turns up in a backpack", boxes: [
+      { x: 3, y: 4, w: 43, h: 28, s: "plain", t: "Player: “I grab her and throw her.”" },
+      { x: 3, y: 37, w: 43, h: 28, s: "plain", t: "Grabbing works!" },
+      { x: 3, y: 70, w: 43, h: 28, s: "plain", t: "She is now in his backpack." } ] },
     { img: "gru", added: "2027-01-01", alt: "Gru presenting a plan that backfires", boxes: [
       { x: 30, y: 8, w: 17, h: 36, s: "plain small", t: "Cellar describes the yard" },
       { x: 79, y: 8, w: 17, h: 36, s: "plain small", t: "AI: “Quick fix!”" },
